@@ -2,6 +2,10 @@
 
 Il manuale si aggiorna di continuo, quindi le voci sono per data.
 
+## 2026-12-04
+
+- Le pagine che citano il manuale Fujifilm hanno il link al PDF e spiegano come trovare la pagina giusta sul telefono.
+
 ## 2026-12-03
 
 Prima pubblicazione, su https://fotografia.albgri.com.
