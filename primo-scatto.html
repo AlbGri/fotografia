@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it" data-pagina="primo-scatto">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'self'">
+    <title>Primo scatto · Fotografia</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/caratteri/caratteri.css">
+    <link rel="stylesheet" href="assets/stile-comune.css">
+    <link rel="stylesheet" href="assets/fotografia.css">
+    <script src="assets/sito.js"></script>
+    <script src="assets/schemi.js" defer></script>
+</head>
+<body>
+<header class="barra">
+    <a class="marchio" href="./">Fotografia</a>
+    <span class="briciole"></span>
+    <span class="controlli"><button type="button" class="btn tema" id="tema" aria-label="Passa al tema scuro"><i></i><span class="et">Scuro</span></button></span>
+</header>
+<div class="pagina">
+    <nav id="mappa" aria-label="Mappa del sito"></nav>
+    <main class="documento">
+        <h1>Il primo scatto</h1>
+        <p>Tre foto. Le prime due con lo zoom 13-33 mm, che mette a fuoco da solo: una in automatico e una in priorità
+        di diaframmi, il modo in cui userai la fotocamera quasi sempre. La terza con il macro, dove fuoco e diaframma
+        li regoli tu. Serve un quarto d'ora, e i numeri di pagina rimandano al manuale ufficiale della X-T30 III.</p>
+        <p>I nomi sottolineati a puntini si toccano, e compare il disegno della fotocamera con quel comando in giallo.</p>
+
+        <h2 id="prima">Prima di cominciare</h2>
+        <ul>
+            <li>Batteria carica e scheda di memoria inserita. Vanno tutte e due nello sportello sotto la fotocamera (pag. 39).</li>
+            <li>Lo zoom XC 13-33 mm montato.</li>
+            <li>Un soggetto fermo ad almeno un metro, per esempio un vaso o un libro, in una stanza con la luce di una finestra.</li>
+        </ul>
+
+        <h2 id="automatico">Primo scatto, in automatico</h2>
+        <ol class="passi">
+            <li><p><b>Accendi.</b> Porta su <code>ON</code> la <span class="comando" role="button" tabindex="0" data-c="accensione">leva intorno al pulsante di scatto</span> (pag. 46).</p>
+                <p><span class="et-passo">Sul display</span>l'inquadratura. Se lo schermo resta nero, controlla di non
+                avere l'occhio o la mano vicino al <span class="comando" role="button" tabindex="0" data-c="mirino">mirino</span>.
+                Quando qualcosa si avvicina, lo schermo si spegne e si accende il mirino.</p></li>
+            <li><p><b>Metti la fotocamera in automatico.</b> Sposta su <code>AUTO</code> la
+                <span class="comando" role="button" tabindex="0" data-c="levetta-auto">levetta AUTO</span>, attaccata alla
+                <span class="comando" role="button" tabindex="0" data-c="ghiera-tempi">ghiera dei tempi</span> (pag. 8).
+                Da qui la fotocamera decide da sola tempo, diaframma e ISO.</p>
+                <p><span class="et-passo">Sul display</span>il simbolo del tipo di scena che la fotocamera riconosce (pag. 52).</p></li>
+            <li><p><b>Inquadra.</b> Tieni la fotocamera con due mani, la sinistra sotto l'obiettivo e i gomiti vicini al corpo.
+                Gira l'anello dello zoom verso destra per avvicinarti (33 mm) e verso sinistra per allargare (13 mm) (pag. 53).</p></li>
+            <li><p><b>Metti a fuoco.</b> Premi il <span class="comando" role="button" tabindex="0" data-c="scatto">pulsante di scatto</span>
+                a metà, senza arrivare in fondo, e tienilo lì.</p>
+                <p><span class="et-passo">Sul display</span>il riquadro del fuoco e la spia diventano verdi (pag. 53).
+                Se il riquadro diventa rosso, la fotocamera non trova il fuoco. Allontanati un po' o inquadra un bordo
+                ben visibile, poi riprova.</p></li>
+            <li><p><b>Scatta.</b> Con il pulsante ancora a metà, premilo fino in fondo senza strattoni.</p></li>
+            <li><p><b>Guarda la foto.</b> Premi il <span class="comando" role="button" tabindex="0" data-c="riproduzione">pulsante di riproduzione</span>,
+                quello con il triangolo (pag. 54). Per ingrandire gira la
+                <span class="comando" role="button" tabindex="0" data-c="ghiera-posteriore">ghiera posteriore</span> verso destra;
+                per spostarti nella foto ingrandita usa la <span class="comando" role="button" tabindex="0" data-c="levetta">levetta</span>;
+                per uscire premi <span class="comando" role="button" tabindex="0" data-c="disp-back"><code>DISP/BACK</code></span> (pag. 231).</p>
+                <p><span class="et-passo">Verifica</span>ingrandita, la parte del soggetto su cui hai messo a fuoco ha i bordi netti.
+                Se è tutta un po' impastata, vedi <a class="rimando" href="#problemi">Se qualcosa non va</a>.</p></li>
+        </ol>
+
+        <h2 id="diaframmi">Secondo scatto, in priorità di diaframmi</h2>
+        <p>Stesso soggetto, stessa distanza. Il diaframma lo scegli tu e la fotocamera sceglie il tempo. L'ISO resta
+        su <code>AUTO1</code>, come l'hai impostato, e la fotocamera lo alza solo se senza farlo il tempo scenderebbe sotto 1/250.</p>
+        <ol class="passi">
+            <li><p><b>Esci dall'automatico.</b> Sposta la <span class="comando" role="button" tabindex="0" data-c="levetta-auto">levetta AUTO</span>
+                via da <code>AUTO</code>.</p></li>
+            <li><p><b>Lascia il tempo alla fotocamera.</b> Gira la <span class="comando" role="button" tabindex="0" data-c="ghiera-tempi">ghiera dei tempi</span>
+                sulla <code>A</code> rossa (pag. 76).</p></li>
+            <li><p><b>Controlla la compensazione.</b> La <span class="comando" role="button" tabindex="0" data-c="ghiera-compensazione">ghiera della compensazione</span>
+                deve essere su <code>0</code>.</p></li>
+            <li><p><b>Scegli il diaframma.</b> Premi al centro la <span class="comando" role="button" tabindex="0" data-c="ghiera-anteriore">ghiera anteriore</span>,
+                quella sotto l'indice destro. In basso sul display i valori che puoi cambiare sono azzurri, il numero
+                con la <code>F</code> e l'ISO, e ogni pressione ne evidenzia uno. Quando è evidenziato il numero con la
+                <code>F</code>, gira la ghiera fino a <code>F8</code>.</p>
+                <p><span class="et-passo">Sul display</span>in basso a sinistra la lettera <code>A</code>, che indica la
+                priorità di diaframmi (pag. 76). Se compare <code>P</code>, girando hai superato il diaframma più chiuso e il
+                diaframma è tornato automatico. Torna indietro di uno scatto della ghiera (pag. 320).</p>
+                <p>Se in basso non vedi nessun numero, premi <span class="comando" role="button" tabindex="0" data-c="disp-back"><code>DISP/BACK</code></span>
+                finché compaiono: alcune schermate li nascondono per lasciare libera l'inquadratura (pag. 21). Se giri la ghiera
+                prima di premerla non cambia niente, perché è sul tempo, che in priorità di diaframmi sceglie la fotocamera.</p></li>
+            <li><p><b>Metti a fuoco, scatta e guarda la foto</b> come nel primo scatto.</p>
+                <p><span class="et-passo">Verifica</span>con il pulsante a metà, leggi sul display il tempo che ha scelto la
+                fotocamera, accanto a <code>S.S.</code>. La Fuji scrive solo il numero sotto la frazione, quindi <code>250</code>
+                vuol dire 1/250 di secondo e <code>20</code> vuol dire 1/20; un numero con le virgolette, come <code>1.3"</code>,
+                sono secondi interi. Se il tempo è più lento di 1/250, l'ISO ha già raggiunto 1600 e la luce è poca, quindi
+                avvicinati alla finestra.</p></li>
+        </ol>
+
+        <h2 id="macro">Terzo scatto, con il macro</h2>
+        <p>Il 7Artisans 60 mm non comunica con la fotocamera. Fuoco e diaframma si regolano su due anelli dell'obiettivo,
+        quello con le distanze e quello con i numeri del diaframma (2.8, 4, 5.6, 8...), mentre la fotocamera continua a
+        scegliere il tempo. Come soggetto va bene una foglia o un fiore. Comincia da una trentina di centimetri e avvicinati poco alla volta.</p>
+        <ol class="passi">
+            <li><p><b>Cambia obiettivo.</b> Spegni la fotocamera. Tieni premuto il
+                <span class="comando" role="button" tabindex="0" data-c="sblocco-obiettivo">pulsante di sblocco</span>, gira lo zoom e toglilo.
+                Monta il macro allineando il suo segno con quello sulla fotocamera e giralo fino allo scatto (pag. 37).</p></li>
+            <li><p><b>Passa al fuoco manuale.</b> Porta il <span class="comando" role="button" tabindex="0" data-c="selettore-fuoco">selettore della messa a fuoco</span>
+                su <code>M</code>. La <span class="comando" role="button" tabindex="0" data-c="ghiera-tempi">ghiera dei tempi</span> resta sulla
+                <code>A</code> e l'ISO su <code>AUTO1</code>.</p>
+                <p><span class="et-passo">Verifica</span><code>SHOOT WITHOUT LENS</code> è su <code>ON</code>, come l'hai già messo.
+                Con <code>OFF</code> la fotocamera non scatta, perché crede che l'obiettivo manchi (pag. 315).</p></li>
+            <li><p><b>Apri il diaframma.</b> Gira l'anello del diaframma su <code>2.8</code>. Lo schermo è più luminoso e la parte
+                a fuoco è sottile, quindi vedi bene dove cade il fuoco.</p></li>
+            <li><p><b>Metti a fuoco.</b> Gira l'anello delle distanze finché i bordi del soggetto si colorano di bianco.
+                È <code>FOCUS PEAK HIGHLIGHT</code>, che hai impostato. Per gli ultimi millimetri lascia fermo l'anello e sposta
+                appena la fotocamera avanti o indietro.</p>
+                <p><span class="et-passo">Sul display</span>bordi bianchi sulla parte a fuoco. Se non compaiono, controlla
+                <code>AF/MF SETTING</code> > <code>MF ASSIST</code> (pag. 166).</p></li>
+            <li><p><b>Chiudi il diaframma.</b> Gira l'anello del diaframma su <code>8</code> senza toccare l'anello delle distanze.
+                La parte a fuoco si allarga.</p></li>
+            <li><p><b>Scatta e guarda la foto.</b> Premi il <span class="comando" role="button" tabindex="0" data-c="scatto">pulsante di scatto</span>
+                fino in fondo con dolcezza, perché a questa distanza ogni movimento si vede. Poi ingrandisci la foto come nel primo scatto.</p>
+                <p><span class="et-passo">Verifica</span>è nitido proprio il punto che avevi scelto. Se la parte nitida è un po'
+                più avanti o più indietro, fra la messa a fuoco e lo scatto ti sei spostato.</p></li>
+        </ol>
+
+        <h2 id="problemi">Se qualcosa non va</h2>
+        <ul>
+            <li><b>Il pulsante non scatta.</b> Con lo zoom, la fotocamera non ha trovato il fuoco e il riquadro è rosso.
+                Allontanati, perché ogni obiettivo ha una distanza sotto la quale non mette a fuoco. Con il macro, controlla
+                <code>SHOOT WITHOUT LENS</code>.</li>
+            <li><b>Il tempo o il diaframma sono in rosso.</b> Con quelle impostazioni la fotocamera non arriva a una foto
+                abbastanza chiara (pag. 74, 77). In priorità di diaframmi scegli un numero F più basso o cerca più luce.</li>
+            <li><b>La foto è impastata dappertutto.</b> È mossa, perché durante lo scatto la fotocamera si è spostata. Tieni i gomiti
+                contro il corpo e premi il pulsante con dolcezza.</li>
+            <li><b>Il soggetto è impastato ma lo sfondo è nitido.</b> Il fuoco è finito sullo sfondo. Con lo zoom il riquadro
+                del fuoco deve stare sul soggetto prima di premere a metà. Con il macro rifai la messa a fuoco a 2.8.</li>
+        </ul>
+
+        <footer class="piede">Il codice è sotto licenza AGPL-3.0, i testi sotto CC BY-SA 4.0 ·
+            <a href="https://github.com/AlbGri/fotografia">Sorgenti su GitHub</a></footer>
+    </main>
+</div>
+<button type="button" class="btn fab" id="apri-mappa">Mappa</button>
+</body>
+</html>

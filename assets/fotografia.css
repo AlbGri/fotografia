@@ -1,0 +1,30 @@
+/* Elementi propri del manuale; i valori vengono dalle variabili di stile-comune.css */
+
+/* Passi da seguire con la fotocamera in mano: un riquadro per passo, numero nel cerchio */
+.passi { counter-reset: passo; list-style: none; margin: 0 0 12px; padding: 0; }
+.documento .passi { padding-left: 0; }
+.passi > li { position: relative; margin-bottom: 8px; padding: 9px 12px 9px 44px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.passi > li::before { counter-increment: passo; content: counter(passo); position: absolute; left: 11px; top: 9px; width: 23px; height: 23px;
+  border: 1.5px solid var(--ink); border-radius: 50%; text-align: center; font-weight: 700; font-size: .88rem; line-height: 20px; }
+.passi p:last-child { margin-bottom: 0; }
+/* codice in linea su superficie: prende il colore della pagina, come nelle schede */
+.passi :not(pre) > code { background: var(--bg); }
+/* "Sul display", "Verifica": etichette da trovare scorrendo con la fotocamera in mano */
+.et-passo { margin-right: 6px; color: var(--muted); font-size: .88rem; font-weight: 700; }
+.inizio { margin: 10px 0 4px; }
+
+/* Nome di un comando nel testo: si tocca (o si sorvola) e compare lo schema con il comando evidenziato */
+.comando { cursor: pointer; text-decoration: underline dotted 1.5px; text-underline-offset: 3px; }
+.comando:hover { text-decoration-style: solid; }
+.schema-comando { position: absolute; z-index: 25; width: min(320px, calc(100vw - 16px)); padding: 8px 10px; background: var(--surface);
+  border: 1px solid var(--ink); border-radius: 6px; font-size: .92rem; }
+.schema-comando p { margin: 0 0 4px; }
+.schema-comando p:last-child { margin: 0; }
+.schema-comando .sc-nome { font: 700 1.05rem/1.2 var(--serif); }
+.schema-comando .sc-vista { color: var(--muted); font-size: .88rem; }
+.schema-comando svg { display: block; width: 100%; margin: 4px 0; }
+.sc-corpo { fill: var(--surface-2); stroke: var(--muted); stroke-width: 1.2; }
+.sc-parte { fill: var(--bg); stroke: var(--muted); stroke-width: 1.2; }
+.sc-foro { fill: var(--surface); stroke: var(--line); }
+.sc-parte.evidente { fill: var(--accent); stroke: var(--ink); stroke-width: 2; }
+.sc-testo { fill: var(--muted); font: 11px var(--sans); text-anchor: middle; }
