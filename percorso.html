@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="it" data-pagina="percorso">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'self'">
+    <title>Percorso a casa · Fotografia</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/caratteri/caratteri.css">
+    <link rel="stylesheet" href="assets/stile-comune.css">
+    <link rel="stylesheet" href="assets/fotografia.css">
+    <script src="assets/sito.js"></script>
+    <script src="assets/schemi.js" defer></script>
+    <script src="assets/percorso.js" defer></script>
+</head>
+<body>
+<header class="barra">
+    <a class="marchio" href="./">Fotografia</a>
+    <span class="briciole"></span>
+    <span class="controlli"><button type="button" class="btn tema" id="tema" aria-label="Passa al tema scuro"><i></i><span class="et">Scuro</span></button></span>
+</header>
+<div class="pagina">
+    <nav id="mappa" aria-label="Mappa del sito"></nav>
+    <main class="documento percorso">
+        <h1>Percorso a casa</h1>
+        <p>Otto esercizi brevi, da fare con la fotocamera in mano, anche uno per sera. Ognuno dice cosa guardare per capire
+        se è riuscito. Le spunte restano salvate in questo browser.</p>
+
+        <h2 id="mani" data-mappa="Comandi">Conoscere i comandi</h2>
+        <ol class="passi">
+            <li class="esercizio"><p><label><input type="checkbox" id="primo-scatto"> <b>Il primo scatto.</b></label>
+                Segui la pagina <a class="rimando" href="primo-scatto.html">Primo scatto</a> dall'inizio alla fine.</p>
+                <p><span class="et-passo">Riuscito</span>hai tre foto, e nell'ultima, fatta con il macro, il punto che avevi
+                scelto è nitido.</p></li>
+            <li class="esercizio"><p><label><input type="checkbox" id="senza-guardare"> <b>I comandi senza guardare.</b></label>
+                Tieni la fotocamera come per scattare, con l'occhio al mirino, e trova al tatto la
+                <span class="comando" role="button" tabindex="0" data-c="ghiera-anteriore">ghiera anteriore</span>, la
+                <span class="comando" role="button" tabindex="0" data-c="ghiera-posteriore">ghiera posteriore</span>, la
+                <span class="comando" role="button" tabindex="0" data-c="ghiera-compensazione">ghiera della compensazione</span>
+                e il <span class="comando" role="button" tabindex="0" data-c="selettore-fuoco">selettore della messa a fuoco</span>.</p>
+                <p><span class="et-passo">Riuscito</span>premendo la ghiera anteriore e girandola, guardando nel mirino porti il
+                diaframma a <code>F8</code> e l'ISO su <code>AUTO1</code>.</p></li>
+        </ol>
+
+        <h2 id="diaframma" data-mappa="Diaframma e tempo">Diaframma, tempo e luce</h2>
+        <ol class="passi">
+            <li class="esercizio"><p><label><input type="checkbox" id="stesso-fiore"> <b>Lo stesso fiore a f/2.8, f/8 e f/11.</b></label>
+                Con il macro, la ghiera dei tempi su <code>A</code> e la fotocamera ferma, per esempio appoggiata su dei
+                libri. Metti a fuoco una volta sola, a f/2.8, poi fai tre foto cambiando solo l'anello del diaframma.</p>
+                <p><span class="et-passo">Riuscito</span>ingrandendo, a f/2.8 è nitido solo il punto di fuoco e a f/11 molto
+                di più. Prima di ogni scatto, sul display il tempo si allunga o l'ISO sale: è la luce che manca chiudendo.
+                Confronta con il <a class="rimando" href="perche.html#prova">calcolatore</a>.</p></li>
+            <li class="esercizio"><p><label><input type="checkbox" id="250-500"> <b>Da 1/250 a 1/500.</b></label>
+                Stesso fiore, f/8, ghiera dei tempi prima su <code>250</code> e poi su <code>500</code>. Rifallo vicino a
+                una finestra e poi in fondo alla stanza.</p>
+                <p><span class="et-passo">Riuscito</span>a <code>500</code> l'ISO sul display raddoppia. In fondo alla stanza
+                arriva a 1600 e la foto viene più scura: la luce per 1/500 non basta più.</p></li>
+            <li class="esercizio"><p><label><input type="checkbox" id="sfocato-mosso"> <b>Sfocato e mosso, apposta.</b></label>
+                Con lo zoom fai due foto sbagliate di proposito. Una con la ghiera dei tempi su <code>4</code>, cioè 1/4 di
+                secondo, muovendo appena la fotocamera. L'altra con il riquadro del fuoco su un oggetto lontano e un
+                soggetto vicino.</p>
+                <p><span class="et-passo">Riuscito</span>ingrandendo le riconosci senza ricordarti quale è quale: la mossa ha
+                scie dappertutto, la sfocata ha un punto nitido nel posto sbagliato. Vedi
+                <a class="rimando" href="perche.html#sfocato-mosso">Sfocato o mosso</a>.</p></li>
+        </ol>
+
+        <h2 id="macro" data-mappa="Macro">Fuoco a mano e profondità di campo</h2>
+        <ol class="passi">
+            <li class="esercizio"><p><label><input type="checkbox" id="peaking"> <b>Il colore del peaking.</b></label>
+                Fotografa con il macro un fiore o un foglio bianco e poi uno rosso, provando <code>WHITE</code> e
+                <code>RED</code> di <code>FOCUS PEAK HIGHLIGHT</code> (tieni premuta la ghiera posteriore).</p>
+                <p><span class="et-passo">Riuscito</span>sai quale colore usare con quale soggetto, perché l'hai visto sparire.</p></li>
+            <li class="esercizio"><p><label><input type="checkbox" id="matita"> <b>La formica finta.</b></label>
+                Una matita sul tavolo fa la formica. Con il macro a f/2.8 fotografala prima lungo il corpo, con la punta verso
+                l'obiettivo e il fuoco sulla punta, poi di fianco. Ripeti a f/8.</p>
+                <p><span class="et-passo">Riuscito</span>lungo il corpo è nitido solo un tratto vicino alla punta, di fianco tutta
+                la scritta sulla matita, anche a f/2.8.</p></li>
+        </ol>
+
+        <h2 id="confronto" data-mappa="Fuji e telefono">Fuji e telefono</h2>
+        <ol class="passi">
+            <li class="esercizio"><p><label><input type="checkbox" id="galaxy"> <b>Lo stesso soggetto con tutti e due.</b></label>
+                Da una finestra, un edificio o un albero contro il cielo. Una foto con il Galaxy, una con la Fuji in
+                <code>AUTO</code>, una in priorità di diaframmi a f/8 con <code>PROVIA</code>, una con <code>Velvia</code>
+                e <code>DYNAMIC RANGE</code> su <code>DR200</code>. Guardale sul computer, a tutto schermo e poi ingrandite.</p>
+                <p><span class="et-passo">Riuscito</span>sai dire quando vince il telefono e quando la Fuji. Vedi
+                <a class="rimando" href="fuji-o-telefono.html">Fuji o telefono</a>.</p></li>
+        </ol>
+
+        <footer class="piede">Il codice è sotto licenza AGPL-3.0, i testi sotto CC BY-SA 4.0 ·
+            <a href="https://github.com/AlbGri/fotografia">Sorgenti su GitHub</a></footer>
+    </main>
+</div>
+<button type="button" class="btn fab" id="apri-mappa">Mappa</button>
+</body>
+</html>

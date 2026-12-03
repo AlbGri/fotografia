@@ -1,23 +1,22 @@
 // Guscio comune: tema, mappa del sito, briciole, riquadri della home. Si carica nella <head>
 // senza defer, cosi' il tema scelto vale prima che la pagina si disegni.
 
-// Le pagine per gruppo: mappa, briciole e riquadri della home vengono da qui.
-// pronta: false finche' la pagina non e' scritta (riquadro senza link, assente dalla mappa)
+// Le pagine per gruppo: mappa, briciole e riquadri della home vengono da qui
 const GRUPPI = [
     { nome: 'Per cominciare', pagine: [
-        { file: 'primo-scatto', titolo: 'Primo scatto', nota: 'Dalla fotocamera spenta alla foto ingrandita per controllarla.', pronta: true },
-        { file: 'comandi', titolo: 'I comandi', nota: 'Dove sono ghiere e pulsanti, cosa leggere, come verificare.', pronta: true },
-        { file: 'configurazione', titolo: 'La mia configurazione', nota: 'Come ho impostato la fotocamera e dove si cambia.', pronta: true },
+        { file: 'primo-scatto', titolo: 'Primo scatto', nota: 'Dalla fotocamera spenta alla foto ingrandita per controllarla.' },
+        { file: 'comandi', titolo: 'I comandi', nota: 'Dove sono ghiere e pulsanti, cosa leggere, come verificare.' },
+        { file: 'configurazione', titolo: 'La mia configurazione', nota: 'Come ho impostato la fotocamera e dove si cambia.' },
     ] },
     { nome: 'Capire', pagine: [
-        { file: 'perche', titolo: 'Perché la foto cambia', nota: 'Diaframma, tempo, ISO: la formica, la luce, lo sfocato e il mosso.', pronta: true },
-        { file: 'obiettivi', titolo: 'I due obiettivi', nota: 'Lo zoom con l\'autofocus e il macro da mettere a fuoco a mano.', pronta: true },
-        { file: 'fuji-o-telefono', titolo: 'Fuji o telefono', nota: 'Quando conviene il Galaxy e quando la Fuji dà altro.', pronta: false },
+        { file: 'perche', titolo: 'Perché la foto cambia', nota: 'Diaframma, tempo, ISO: la formica, la luce, lo sfocato e il mosso.' },
+        { file: 'obiettivi', titolo: 'I due obiettivi', nota: 'Lo zoom con l\'autofocus e il macro da mettere a fuoco a mano.' },
+        { file: 'fuji-o-telefono', titolo: 'Fuji o telefono', nota: 'Quando conviene il Galaxy e quando la Fuji dà altro.' },
     ] },
     { nome: 'Fare pratica', pagine: [
-        { file: 'percorso', titolo: 'Percorso a casa', nota: 'Esercizi brevi, con la fotocamera in mano.', pronta: false },
-        { file: 'campo', titolo: 'Schede sul campo', nota: 'Fiori, insetti, monumenti: da dove partire e come correggere.', pronta: true },
-        { file: 'cambio-obiettivo', titolo: 'Cambio obiettivo', nota: 'Cosa sistemare quando passi dal macro allo zoom e viceversa.', pronta: false },
+        { file: 'percorso', titolo: 'Percorso a casa', nota: 'Esercizi brevi, con la fotocamera in mano.' },
+        { file: 'campo', titolo: 'Schede sul campo', nota: 'Fiori, insetti, monumenti: da dove partire e come correggere.' },
+        { file: 'cambio-obiettivo', titolo: 'Cambio obiettivo', nota: 'Cosa sistemare quando passi dal macro allo zoom e viceversa.' },
     ] },
 ];
 const CHIAVE_TEMA = 'fotografia/tema';
@@ -41,7 +40,7 @@ function costruisciMappa() {
     const mappa = document.getElementById('mappa');
     mappa.innerHTML = '<h2>Mappa del sito</h2><ul><li><a href="./" data-pagina="">Home</a></li>'
         + GRUPPI.map(g => `<li><details${g === GRUPPO ? ' open' : ''}><summary>${g.nome}</summary><ul>`
-            + g.pagine.filter(p => p.pronta).map(p =>
+            + g.pagine.map(p =>
                 `<li><a href="${p.file}.html" data-pagina="${p.file}">${p.titolo}</a></li>`).join('')
             + '</ul></details></li>').join('') + '</ul>';
     mappa.querySelector(`[data-pagina="${PAGINA}"]`)?.setAttribute('aria-current', 'page');
@@ -69,9 +68,8 @@ function costruisciHome() {
     const contenitore = document.getElementById('gruppi');
     if (!contenitore) return;
     contenitore.innerHTML = GRUPPI.map(g => `<section class="fila"><h2>${g.nome}</h2><div class="riquadri larghi">`
-        + g.pagine.map(p => p.pronta
-            ? `<a class="riquadro" href="${p.file}.html"><span class="r-titolo">${p.titolo}</span><span class="r-nota">${p.nota}</span></a>`
-            : `<div class="riquadro"><span class="r-titolo">${p.titolo}</span><span class="r-nota">In preparazione</span></div>`).join('')
+        + g.pagine.map(p =>
+            `<a class="riquadro" href="${p.file}.html"><span class="r-titolo">${p.titolo}</span><span class="r-nota">${p.nota}</span></a>`).join('')
         + '</div></section>').join('');
 }
 

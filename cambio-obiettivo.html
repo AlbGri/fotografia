@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it" data-pagina="cambio-obiettivo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'self'">
+    <title>Cambio obiettivo · Fotografia</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/caratteri/caratteri.css">
+    <link rel="stylesheet" href="assets/stile-comune.css">
+    <link rel="stylesheet" href="assets/fotografia.css">
+    <script src="assets/sito.js"></script>
+    <script src="assets/schemi.js" defer></script>
+</head>
+<body>
+<header class="barra">
+    <a class="marchio" href="./">Fotografia</a>
+    <span class="briciole"></span>
+    <span class="controlli"><button type="button" class="btn tema" id="tema" aria-label="Passa al tema scuro"><i></i><span class="et">Scuro</span></button></span>
+</header>
+<div class="pagina">
+    <nav id="mappa" aria-label="Mappa del sito"></nav>
+    <main class="documento">
+        <h1>Cambio obiettivo</h1>
+        <p>Cosa sistemare ogni volta che passi da un obiettivo all'altro. L'errore più facile è rimontare lo zoom con il
+        selettore della messa a fuoco ancora su <code>M</code>: la fotocamera non mette più a fuoco da sola, e premendo
+        a metà non succede niente.</p>
+        <p>Prima di staccare l'obiettivo spegni la fotocamera e tieni il lato aperto verso il basso, così entra meno
+        polvere. Per staccarlo tieni premuto il
+        <span class="comando" role="button" tabindex="0" data-c="sblocco-obiettivo">pulsante di sblocco</span> e giralo;
+        per montarlo allinea i segni e giralo fino allo scatto (pag. 37).</p>
+
+        <h2 id="al-macro">Dallo zoom al macro</h2>
+        <ol class="passi">
+            <li><p>Porta il <span class="comando" role="button" tabindex="0" data-c="selettore-fuoco">selettore della messa a fuoco</span>
+                su <code>M</code>.</p></li>
+            <li><p>Controlla che <code>SHOOT WITHOUT LENS</code> sia su <code>ON</code> (pag. 315). Può restarci anche con lo
+                zoom, perché non cambia niente quando l'obiettivo comunica con la fotocamera.</p></li>
+            <li><p>Gira l'anello del diaframma sul valore della scheda, di solito <code>8</code>, e ricordati che non ha scatti.</p></li>
+            <li><p>Scegli la <span class="comando" role="button" tabindex="0" data-c="ghiera-tempi">ghiera dei tempi</span> dalla
+                <a class="rimando" href="campo.html">scheda sul campo</a>: <code>A</code> per i fiori fermi, <code>250</code>
+                o <code>500</code> per gli insetti e il vento.</p></li>
+            <li><p>Guarda il colore del peaking rispetto al soggetto, e cambialo se serve tenendo premuta la
+                <span class="comando" role="button" tabindex="0" data-c="ghiera-posteriore">ghiera posteriore</span>.</p>
+                <p><span class="et-passo">Verifica</span>girando l'anello delle distanze compaiono i bordi colorati.</p></li>
+        </ol>
+
+        <h2 id="allo-zoom">Dal macro allo zoom</h2>
+        <ol class="passi">
+            <li><p>Riporta il <span class="comando" role="button" tabindex="0" data-c="selettore-fuoco">selettore della messa a fuoco</span>
+                su <code>S</code>.</p></li>
+            <li><p>Riporta la <span class="comando" role="button" tabindex="0" data-c="ghiera-tempi">ghiera dei tempi</span>
+                su <code>A</code>, se l'avevi lasciata su un numero per gli insetti.</p></li>
+            <li><p>Controlla il diaframma: con lo zoom lo sceglie la
+                <span class="comando" role="button" tabindex="0" data-c="ghiera-anteriore">ghiera anteriore</span>, e il valore
+                può essere quello rimasto dall'ultima volta. Per un monumento, <code>F8</code>.</p></li>
+            <li><p>Scegli l'ISO: <code>AUTO1</code> all'aperto, <code>AUTO2</code> o <code>AUTO3</code> al chiuso.</p>
+                <p><span class="et-passo">Verifica</span>premendo il pulsante di scatto a metà il riquadro diventa verde. Se non
+                succede niente, il selettore è rimasto su <code>M</code>.</p></li>
+        </ol>
+
+        <h2 id="uguale">Cosa resta uguale</h2>
+        <p>Le impostazioni dei menu, i pulsanti, la ghiera della compensazione e la Film Simulation valgono per tutti e due
+        gli obiettivi, e non vanno toccate.</p>
+
+        <footer class="piede">Il codice è sotto licenza AGPL-3.0, i testi sotto CC BY-SA 4.0 ·
+            <a href="https://github.com/AlbGri/fotografia">Sorgenti su GitHub</a></footer>
+    </main>
+</div>
+<button type="button" class="btn fab" id="apri-mappa">Mappa</button>
+</body>
+</html>

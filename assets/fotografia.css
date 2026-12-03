@@ -57,3 +57,10 @@
 .scheda-campo .numeri { max-width: 460px; }
 .scheda-campo p:last-child { margin-bottom: 0; }
 .scheda-campo :not(pre) > code { background: var(--bg); }
+
+/* Percorso a casa: la casella da spuntare davanti al titolo dell'esercizio */
+.esercizio label { cursor: pointer; }
+.esercizio input[type="checkbox"] { width: 18px; height: 18px; margin: 0 4px 0 0; vertical-align: -3px; }
+/* gli esercizi si contano da 1 a 8 attraverso le sezioni */
+.percorso { counter-reset: passo; }
+.percorso .passi { counter-reset: none; }
