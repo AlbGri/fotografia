@@ -51,3 +51,9 @@
    Le forme non hanno stili propri: li ereditano dal gruppo esterno o dalla copia (use) */
 .f-alone { fill: none; stroke: var(--bg); stroke-width: 5; stroke-linecap: round; }
 .f-linee { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-linecap: round; }
+
+/* Schede sul campo: un riquadro per situazione, impostazioni in alto e correzioni sotto */
+.scheda-campo { margin: 4px 0 12px; padding: 9px 12px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.scheda-campo .numeri { max-width: 460px; }
+.scheda-campo p:last-child { margin-bottom: 0; }
+.scheda-campo :not(pre) > code { background: var(--bg); }

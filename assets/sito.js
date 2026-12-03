@@ -16,7 +16,7 @@ const GRUPPI = [
     ] },
     { nome: 'Fare pratica', pagine: [
         { file: 'percorso', titolo: 'Percorso a casa', nota: 'Esercizi brevi, con la fotocamera in mano.', pronta: false },
-        { file: 'campo', titolo: 'Schede sul campo', nota: 'Fiori, insetti, monumenti: da dove partire e come correggere.', pronta: false },
+        { file: 'campo', titolo: 'Schede sul campo', nota: 'Fiori, insetti, monumenti: da dove partire e come correggere.', pronta: true },
         { file: 'cambio-obiettivo', titolo: 'Cambio obiettivo', nota: 'Cosa sistemare quando passi dal macro allo zoom e viceversa.', pronta: false },
     ] },
 ];
