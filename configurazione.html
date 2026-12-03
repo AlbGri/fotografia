@@ -45,7 +45,7 @@
                 <tr><td><span class="comando" role="button" tabindex="0" data-c="ghiera-tempi">Ghiera dei tempi</span></td><td><code>A</code> rossa</td></tr>
                 <tr><td><span class="comando" role="button" tabindex="0" data-c="levetta-auto">Levetta AUTO</span></td><td>fuori da <code>AUTO</code></td></tr>
                 <tr><td><span class="comando" role="button" tabindex="0" data-c="ghiera-compensazione">Ghiera della compensazione</span></td><td><code>0</code></td></tr>
-                <tr><td><span class="comando" role="button" tabindex="0" data-c="ghiera-film">Ghiera Film Simulation</span></td><td><code>FS3</code>, ricetta da identificare</td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="ghiera-film">Ghiera Film Simulation</span></td><td><code>FS3</code>, cioè <code>PRO Neg. Std</code></td></tr>
                 <tr><td><span class="comando" role="button" tabindex="0" data-c="selettore-fuoco">Selettore della messa a fuoco</span></td><td><code>S</code> con lo zoom, <code>M</code> con il macro</td></tr>
             </tbody>
         </table>
@@ -87,8 +87,8 @@
             <thead><tr><th>Programma</th><th><code>DEFAULT SENSITIVITY</code></th><th><code>MAX. SENSITIVITY</code></th><th><code>MIN. SHUTTER SPEED</code></th></tr></thead>
             <tbody>
                 <tr><td><code>AUTO1</code></td><td>160</td><td>1600</td><td>1/250</td></tr>
-                <tr><td><code>AUTO2</code></td><td colspan="3">da leggere</td></tr>
-                <tr><td><code>AUTO3</code></td><td colspan="3">da leggere</td></tr>
+                <tr><td><code>AUTO2</code></td><td>160</td><td>6400</td><td>1/125</td></tr>
+                <tr><td><code>AUTO3</code></td><td>160</td><td>12800</td><td>1/60</td></tr>
             </tbody>
         </table>
 
@@ -96,15 +96,15 @@
         <table>
             <thead><tr><th>Voce</th><th>Valore</th><th>Dove</th></tr></thead>
             <tbody>
-                <tr><td><code>MF ASSIST</code></td><td><code>FOCUS PEAK HIGHLIGHT</code>, <code>WHITE (HIGH)</code></td><td><code>AF/MF SETTING</code> (pag. 166)</td></tr>
-                <tr><td><code>FOCUS CHECK</code></td><td>da leggere</td><td><code>AF/MF SETTING</code> (pag. 167)</td></tr>
+                <tr><td><code>MF ASSIST</code></td><td><code>FOCUS PEAK HIGHLIGHT</code>, <code>RED (HIGH)</code></td><td><code>AF/MF SETTING</code> (pag. 166)</td></tr>
+                <tr><td><code>FOCUS CHECK</code></td><td><code>ON</code></td><td><code>AF/MF SETTING</code> (pag. 167)</td></tr>
                 <tr><td><code>SHOOT WITHOUT LENS</code></td><td><code>ON</code>, per il macro</td><td><code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> (pag. 315)</td></tr>
                 <tr><td><code>APERTURE SETTING</code></td><td><code>AUTO + MANUAL</code></td><td><code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> (pag. 320)</td></tr>
                 <tr><td><code>LOCK SETTING</code></td><td><code>UNLOCK</code></td><td><code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> > <code>LOCK</code> (pag. 322)</td></tr>
             </tbody>
         </table>
-        <p>Il bianco dei bordi a fuoco sparisce sui fiori bianchi: in quel caso conviene un altro colore di
-        <code>FOCUS PEAK HIGHLIGHT</code>, per esempio il rosso. Tenendo premuta la ghiera posteriore si cambia senza
+        <p>Il rosso dei bordi a fuoco sparisce sui fiori rossi, come un papavero. In quel caso conviene un altro colore
+        di <code>FOCUS PEAK HIGHLIGHT</code>, per esempio il bianco. Tenendo premuta la ghiera posteriore si cambia senza
         passare dal menu (pag. 166).</p>
 
         <h2 id="immagine">Qualità dell'immagine</h2>
@@ -115,10 +115,10 @@
             <tbody>
                 <tr><td><code>IMAGE QUALITY</code></td><td><code>FINE+RAW</code>: ogni scatto salva un JPEG e un RAW</td></tr>
                 <tr><td><code>IMAGE SIZE</code></td><td><code>L</code>, la più grande</td></tr>
-                <tr><td><code>RAW RECORDING</code></td><td>da leggere (il corso consiglia <code>LOSSLESS COMPRESSED</code>, pag. 128)</td></tr>
+                <tr><td><code>RAW RECORDING</code></td><td><code>LOSSLESS COMPRESSED</code>: il RAW occupa meno spazio senza perdere niente (pag. 128)</td></tr>
                 <tr><td><code>DYNAMIC RANGE</code></td><td><code>DR100</code> (pag. 139)</td></tr>
                 <tr><td><code>WHITE BALANCE</code></td><td><code>AUTO</code></td></tr>
-                <tr><td><code>FILM SIMULATION DIAL SETTING</code></td><td>ricetta in <code>FS3</code> da identificare (pag. 130)</td></tr>
+                <tr><td><code>FILM SIMULATION DIAL SETTING</code></td><td><code>FS3</code> con <code>FILM SIMULATION</code> su <code>PRO Neg. Std</code>, che nella schermata completa ha l'icona <code>NS</code>, e <code>FS RECIPE</code> su <code>OFF</code> (pag. 130)</td></tr>
                 <tr><td>Grana, <code>COLOR CHROME EFFECT</code>, colore, nitidezza, <code>CLARITY</code></td><td>spenti o a 0</td></tr>
             </tbody>
         </table>
@@ -126,16 +126,10 @@
         <h2 id="q-menu">Menu rapido</h2>
         <p>Si apre con <span class="comando" role="button" tabindex="0" data-c="q"><code>Q</code></span> e si modifica in
         <code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> > <code>EDIT/SAVE QUICK MENU</code> (pag. 311). Ha quattro
-        caselle: una con la lettera <code>A</code>, da identificare, poi <code>WHITE BALANCE</code>, <code>LCD BRIGHTNESS</code>
-        e <code>TOUCH SCREEN MODE</code>, che è su <code>OFF</code>.</p>
-
-        <h2 id="da-leggere">Ancora da leggere sulla fotocamera</h2>
-        <ul>
-            <li>I valori di <code>AUTO2</code> e <code>AUTO3</code>.</li>
-            <li><code>FOCUS CHECK</code> e <code>RAW RECORDING</code>.</li>
-            <li>La ricetta in <code>FS3</code>, che nella schermata completa compare con un'icona con le lettere N e S.</li>
-            <li>La voce della casella con la <code>A</code> nel menu rapido.</li>
-        </ul>
+        caselle. La prima, con la lettera <code>A</code>, è <code>SELECT CUSTOM SETTING</code> e mostra
+        <code>Aperture priority AE</code>: serve a richiamare impostazioni salvate, quindi è meglio non girarla per sbaglio.
+        Seguono <code>WHITE BALANCE</code>, <code>LCD BRIGHTNESS</code> e <code>TOUCH SCREEN MODE</code>, che è su
+        <code>OFF</code>.</p>
 
         <footer class="piede">Il codice è sotto licenza AGPL-3.0, i testi sotto CC BY-SA 4.0 ·
             <a href="https://github.com/AlbGri/fotografia">Sorgenti su GitHub</a></footer>
