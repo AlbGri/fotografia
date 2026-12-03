@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="it" data-pagina="obiettivi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'self'">
+    <title>I due obiettivi · Fotografia</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/caratteri/caratteri.css">
+    <link rel="stylesheet" href="assets/stile-comune.css">
+    <link rel="stylesheet" href="assets/fotografia.css">
+    <script src="assets/sito.js"></script>
+    <script src="assets/schemi.js" defer></script>
+</head>
+<body>
+<header class="barra">
+    <a class="marchio" href="./">Fotografia</a>
+    <span class="briciole"></span>
+    <span class="controlli"><button type="button" class="btn tema" id="tema" aria-label="Passa al tema scuro"><i></i><span class="et">Scuro</span></button></span>
+</header>
+<div class="pagina">
+    <nav id="mappa" aria-label="Mappa del sito"></nav>
+    <main class="documento">
+        <h1>I due obiettivi</h1>
+        <p>Lo zoom e il macro lavorano in modo opposto. Con lo zoom la fotocamera fa quasi tutto e tu cambi inquadratura
+        restando fermo. Con il macro fai tutto tu: ti avvicini o ti allontani per inquadrare, e metti a fuoco a mano.</p>
+        <table>
+            <thead><tr><th></th><th>Fujifilm XC 13-33 mm f/3.5-6.3 OIS</th><th>7Artisans 60 mm f/2.8 Macro II</th></tr></thead>
+            <tbody>
+                <tr><td>Inquadratura</td><td>da larga a media, come un 20-50 mm sulle fotocamere a pieno formato</td><td>fissa, stretta come un 90 mm</td></tr>
+                <tr><td>Messa a fuoco</td><td>automatica, con il selettore su <code>S</code> o <code>C</code></td><td>a mano, con l'anello delle distanze e il selettore su <code>M</code></td></tr>
+                <tr><td>Diaframma</td><td>da f/3.5 a 13 mm, da f/6.3 a 33 mm; si sceglie con la ghiera anteriore</td><td>da f/2.8 a f/16 o f/22 (le schede dei rivenditori non concordano), su un anello senza scatti</td></tr>
+                <tr><td>Stabilizzatore</td><td>sì, compensa il tremolio delle mani</td><td>no</td></tr>
+                <tr><td>Parla con la fotocamera</td><td>sì</td><td>no, serve <code>SHOOT WITHOUT LENS</code> su <code>ON</code></td></tr>
+                <tr><td>Più vicino</td><td>da verificare</td><td>17,5 cm dal sensore, cioè a pochi centimetri dalla lente</td></tr>
+                <tr><td>Ingrandimento massimo</td><td>da verificare</td><td>1:1: alla distanza minima un soggetto largo 2,4 cm riempie la foto</td></tr>
+            </tbody>
+        </table>
+        <p>I dati del 7Artisans vengono dalle schede dei rivenditori per il Macro II. La mia è la versione V2.0, che
+        dovrebbe avere le stesse caratteristiche.</p>
+
+        <h2 id="zoom">Lo zoom: cambi inquadratura e mette a fuoco lui</h2>
+        <ul>
+            <li>Gira l'anello dello zoom. A 13 mm entra molto, per piazze, interni e facciate intere; a 33 mm stringi su un
+                dettaglio senza avvicinarti.</li>
+            <li>La fotocamera mette a fuoco nel riquadro che sposti con la
+                <span class="comando" role="button" tabindex="0" data-c="levetta">levetta</span>, quando premi il pulsante
+                di scatto a metà o tieni premuto <span class="comando" role="button" tabindex="0" data-c="ae-l"><code>AE-L</code></span>.</li>
+            <li>Il diaframma lo scegli con la <span class="comando" role="button" tabindex="0" data-c="ghiera-anteriore">ghiera anteriore</span>
+                sulla voce F. Zoomando verso 33 mm il numero più basso possibile sale da 3.5 a 6.3: l'obiettivo lascia entrare
+                meno luce, e al chiuso l'ISO sale.</li>
+            <li>Lo stabilizzatore compensa il tremolio delle mani, ma non ferma un soggetto che si muove. Per un monumento
+                permette tempi lunghi, come 1/30; per una persona che cammina serve comunque un tempo breve.</li>
+        </ul>
+
+        <h2 id="macro">Il macro: ti sposti tu e metti a fuoco tu</h2>
+        <ul>
+            <li>Non c'è zoom. Per far entrare di più nella foto ti allontani, per ingrandire ti avvicini.</li>
+            <li>Per mettere a fuoco con precisione, scegli prima con l'anello delle distanze quanto ingrandire. Poi sposta avanti
+                e indietro tutta la fotocamera, di pochi millimetri, finché il punto giusto si colora.</li>
+            <li>Il diaframma si gira sull'anello e senza scatti, quindi si sposta anche solo toccando l'obiettivo. Prima di
+                scattare controlla il numero sull'anello. La fotocamera non lo conosce: nelle informazioni della foto il
+                diaframma manca o è sbagliato.</li>
+            <li>La luce la misura comunque attraverso l'obiettivo, quindi con la ghiera dei tempi su <code>A</code> sceglie
+                il tempo giusto anche con il macro.</li>
+            <li>Non c'è stabilizzatore e da vicino ogni tremolio si ingrandisce. Un appoggio per i gomiti o per la fotocamera
+                vale più di un tempo breve.</li>
+        </ul>
+
+        <h3 id="peaking">Il focus peaking</h3>
+        <p>Con il selettore della messa a fuoco su <code>M</code>, la fotocamera colora i bordi delle parti a fuoco mentre
+        giri l'anello. Nella mia configurazione è <code>FOCUS PEAK HIGHLIGHT</code> su <code>WHITE (HIGH)</code>, in
+        <code>AF/MF SETTING</code> > <code>MF ASSIST</code> (pag. 166).</p>
+        <ul>
+            <li>Il colore va scelto contro il soggetto. Il bianco sparisce su un fiore bianco, il rosso su un papavero.
+                Tenendo premuta la <span class="comando" role="button" tabindex="0" data-c="ghiera-posteriore">ghiera posteriore</span>
+                lo cambi senza passare dal menu.</li>
+            <li><code>HIGH</code> colora di più e si vede meglio. <code>LOW</code> colora solo i bordi più netti, ed è più
+                preciso quando la zona nitida è sottilissima.</li>
+            <li>Il peaking indica dove cade il fuoco, ma su un soggetto pieno di dettagli colora anche zone appena morbide.
+                Per essere sicuri si ingrandisce.</li>
+        </ul>
+
+        <h3 id="ingrandire">Controllare ingrandendo</h3>
+        <ul>
+            <li>Prima dello scatto, una pressione della <span class="comando" role="button" tabindex="0" data-c="ghiera-posteriore">ghiera posteriore</span>
+                ingrandisce la zona del fuoco, e una seconda pressione torna alla vista normale (pag. 167). Se
+                <code>FOCUS CHECK</code> è su <code>ON</code>, l'ingrandimento parte da solo quando giri l'anello.</li>
+            <li>Dopo lo scatto, apri la foto con il <span class="comando" role="button" tabindex="0" data-c="riproduzione">pulsante di riproduzione</span>,
+                gira la ghiera posteriore verso destra per ingrandire e spostati con la levetta (pag. 231). Premendo la ghiera
+                posteriore la foto si ingrandisce direttamente sul punto di fuoco (pag. 9).</li>
+        </ul>
+        <p><span class="et-passo">Verifica</span>ingrandita al massimo, la parte che volevi nitida, per un insetto l'occhio,
+        ha i bordi netti e i peli o le venature si contano.</p>
+
+        <h2 id="quale">Quale montare</h2>
+        <ul>
+            <li>Lo zoom per monumenti, piazze, interni, paesaggi e persone: inquadra in fretta e mette a fuoco da solo.</li>
+            <li>Il macro per fiori, insetti e dettagli piccoli. Con la sua inquadratura stretta e il diaframma f/2.8 va bene
+                anche per un ritratto con lo sfondo sfocato, da qualche metro.</li>
+        </ul>
+
+        <footer class="piede">Il codice è sotto licenza AGPL-3.0, i testi sotto CC BY-SA 4.0 ·
+            <a href="https://github.com/AlbGri/fotografia">Sorgenti su GitHub</a></footer>
+    </main>
+</div>
+<button type="button" class="btn fab" id="apri-mappa">Mappa</button>
+</body>
+</html>

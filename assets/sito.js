@@ -11,7 +11,7 @@ const GRUPPI = [
     ] },
     { nome: 'Capire', pagine: [
         { file: 'perche', titolo: 'Perché la foto cambia', nota: 'Diaframma, tempo, ISO: la formica, la luce, lo sfocato e il mosso.', pronta: true },
-        { file: 'obiettivi', titolo: 'I due obiettivi', nota: 'Lo zoom con l\'autofocus e il macro da mettere a fuoco a mano.', pronta: false },
+        { file: 'obiettivi', titolo: 'I due obiettivi', nota: 'Lo zoom con l\'autofocus e il macro da mettere a fuoco a mano.', pronta: true },
         { file: 'fuji-o-telefono', titolo: 'Fuji o telefono', nota: 'Quando conviene il Galaxy e quando la Fuji dà altro.', pronta: false },
     ] },
     { nome: 'Fare pratica', pagine: [
