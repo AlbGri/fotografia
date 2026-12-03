@@ -7,7 +7,7 @@ const GRUPPI = [
     { nome: 'Per cominciare', pagine: [
         { file: 'primo-scatto', titolo: 'Primo scatto', nota: 'Dalla fotocamera spenta alla foto ingrandita per controllarla.', pronta: true },
         { file: 'comandi', titolo: 'I comandi', nota: 'Dove sono ghiere e pulsanti, cosa leggere, come verificare.', pronta: true },
-        { file: 'configurazione', titolo: 'La mia configurazione', nota: 'Come ho impostato la fotocamera e dove si cambia.', pronta: false },
+        { file: 'configurazione', titolo: 'La mia configurazione', nota: 'Come ho impostato la fotocamera e dove si cambia.', pronta: true },
     ] },
     { nome: 'Capire', pagine: [
         { file: 'perche', titolo: 'Perché la foto cambia', nota: 'Diaframma, tempo, ISO: la formica, la luce, lo sfocato e il mosso.', pronta: false },

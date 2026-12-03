@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it" data-pagina="configurazione">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'self'">
+    <title>La mia configurazione · Fotografia</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/caratteri/caratteri.css">
+    <link rel="stylesheet" href="assets/stile-comune.css">
+    <link rel="stylesheet" href="assets/fotografia.css">
+    <script src="assets/sito.js"></script>
+    <script src="assets/schemi.js" defer></script>
+</head>
+<body>
+<header class="barra">
+    <a class="marchio" href="./">Fotografia</a>
+    <span class="briciole"></span>
+    <span class="controlli"><button type="button" class="btn tema" id="tema" aria-label="Passa al tema scuro"><i></i><span class="et">Scuro</span></button></span>
+</header>
+<div class="pagina">
+    <nav id="mappa" aria-label="Mappa del sito"></nav>
+    <main class="documento">
+        <h1>La mia configurazione</h1>
+        <p>Come ho impostato la mia X-T30 III, letto sulla fotocamera il 3 dicembre 2026, e dove si cambia ogni voce.
+        Il resto del manuale dà per scontate queste impostazioni, e dopo un ripristino o un aggiornamento qui c'è
+        tutto quello che va rifatto.</p>
+        <p>Molte scelte vengono da un corso video sulla X-T30 III, con due differenze. Le ghiere restano su posizioni
+        vere invece che su <code>T</code> e <code>C</code>, perché così l'impostazione si legge guardandole. E
+        <code>SHOOT WITHOUT LENS</code> è su <code>ON</code>, che il macro richiede.</p>
+        <p>I menu si aprono con <span class="comando" role="button" tabindex="0" data-c="menu-ok"><code>MENU/OK</code></span>.
+        Con la <span class="comando" role="button" tabindex="0" data-c="levetta">levetta</span> a sinistra entri nella colonna
+        delle schede, su e giù cambi scheda, a destra entri nella scheda (pag. 27).</p>
+
+        <h2 id="ghiere">Le ghiere sul corpo</h2>
+        <p>Si leggono guardandole, senza menu.</p>
+        <table>
+            <thead><tr><th>Comando</th><th>Posizione abituale</th></tr></thead>
+            <tbody>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="ghiera-tempi">Ghiera dei tempi</span></td><td><code>A</code> rossa</td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="levetta-auto">Levetta AUTO</span></td><td>fuori da <code>AUTO</code></td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="ghiera-compensazione">Ghiera della compensazione</span></td><td><code>0</code></td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="ghiera-film">Ghiera Film Simulation</span></td><td><code>FS3</code>, ricetta da identificare</td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="selettore-fuoco">Selettore della messa a fuoco</span></td><td><code>S</code> con lo zoom, <code>M</code> con il macro</td></tr>
+            </tbody>
+        </table>
+
+        <h2 id="ghiere-comando">Le ghiere di comando</h2>
+        <p><code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> > <code>COMMAND DIAL SETTING</code> (pag. 312). Ci si arriva
+        anche tenendo premuta la ghiera anteriore.</p>
+        <table>
+            <thead><tr><th>Voce</th><th>Valore</th><th>Effetto</th></tr></thead>
+            <tbody>
+                <tr><td><code>FRONT COMMAND DIAL 1</code></td><td><code>S.S.</code></td><td>tempo, conta solo con la ghiera dei tempi su <code>T</code></td></tr>
+                <tr><td><code>FRONT COMMAND DIAL 2</code></td><td><code>APERTURE</code></td><td>diaframma, solo con lo zoom</td></tr>
+                <tr><td><code>FRONT COMMAND DIAL 3</code></td><td><code>ISO</code></td><td>ISO</td></tr>
+                <tr><td><code>FRONT COMMAND DIAL 4</code></td><td><code>NONE</code></td><td>nessuno</td></tr>
+                <tr><td><code>REAR COMMAND DIAL</code></td><td><code>EXPOSURE COMPENSATION</code></td><td>compensazione, solo con la sua ghiera su <code>C</code></td></tr>
+            </tbody>
+        </table>
+
+        <h2 id="pulsanti">I pulsanti</h2>
+        <p><code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> > <code>FUNCTION (Fn) SETTING</code> (pag. 339). Nella colonna
+        di fabbrica c'è il valore iniziale, per riconoscere cosa ho cambiato.</p>
+        <table>
+            <thead><tr><th>Pulsante</th><th>Mio</th><th>Di fabbrica</th></tr></thead>
+            <tbody>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="fn"><code>Fn</code></span></td><td>nessuna funzione</td><td><code>FACE DETECTION ON/OFF</code></td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="ae-l"><code>AE-L</code></span></td><td><code>AF-ON</code>, mette a fuoco</td><td><code>AE LOCK ONLY</code></td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="af-l"><code>AF-L</code></span></td><td><code>FILM SIMULATION</code></td><td><code>AF LOCK ONLY</code></td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="ghiera-posteriore">Pressione della ghiera posteriore</span></td><td><code>FOCUS CHECK</code></td><td>uguale</td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="q"><code>Q</code></span></td><td><code>QUICK MENU</code></td><td>uguale</td></tr>
+                <tr><td><span class="comando" role="button" tabindex="0" data-c="view-mode"><code>VIEW MODE</code></span></td><td><code>VIEW MODE SETTING</code></td><td>uguale</td></tr>
+                <tr><td>Tocchi sullo schermo, <code>T-Fn1</code>-<code>T-Fn4</code></td><td>nessuna funzione</td><td></td></tr>
+            </tbody>
+        </table>
+
+        <h2 id="iso">ISO</h2>
+        <p><code>SHOOTING SETTING</code> > <code>ISO</code> (pag. 96-97). Per leggere i valori di un programma, evidenzialo e
+        spingi la levetta a destra. Quello in uso è <code>AUTO1</code>.</p>
+        <table>
+            <thead><tr><th>Programma</th><th><code>DEFAULT SENSITIVITY</code></th><th><code>MAX. SENSITIVITY</code></th><th><code>MIN. SHUTTER SPEED</code></th></tr></thead>
+            <tbody>
+                <tr><td><code>AUTO1</code></td><td>160</td><td>1600</td><td>1/250</td></tr>
+                <tr><td><code>AUTO2</code></td><td colspan="3">da leggere</td></tr>
+                <tr><td><code>AUTO3</code></td><td colspan="3">da leggere</td></tr>
+            </tbody>
+        </table>
+
+        <h2 id="macro" data-mappa="Fuoco manuale e macro">Fuoco manuale e obiettivo macro</h2>
+        <table>
+            <thead><tr><th>Voce</th><th>Valore</th><th>Dove</th></tr></thead>
+            <tbody>
+                <tr><td><code>MF ASSIST</code></td><td><code>FOCUS PEAK HIGHLIGHT</code>, <code>WHITE (HIGH)</code></td><td><code>AF/MF SETTING</code> (pag. 166)</td></tr>
+                <tr><td><code>FOCUS CHECK</code></td><td>da leggere</td><td><code>AF/MF SETTING</code> (pag. 167)</td></tr>
+                <tr><td><code>SHOOT WITHOUT LENS</code></td><td><code>ON</code>, per il macro</td><td><code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> (pag. 315)</td></tr>
+                <tr><td><code>APERTURE SETTING</code></td><td><code>AUTO + MANUAL</code></td><td><code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> (pag. 320)</td></tr>
+                <tr><td><code>LOCK SETTING</code></td><td><code>UNLOCK</code></td><td><code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> > <code>LOCK</code> (pag. 322)</td></tr>
+            </tbody>
+        </table>
+        <p>Il bianco dei bordi a fuoco sparisce sui fiori bianchi: in quel caso conviene un altro colore di
+        <code>FOCUS PEAK HIGHLIGHT</code>, per esempio il rosso. Tenendo premuta la ghiera posteriore si cambia senza
+        passare dal menu (pag. 166).</p>
+
+        <h2 id="immagine">Qualità dell'immagine</h2>
+        <p>Nella scheda <code>IMAGE QUALITY SETTING</code>, e quasi tutte si vedono nella schermata completa di
+        <span class="comando" role="button" tabindex="0" data-c="disp-back"><code>DISP/BACK</code></span>.</p>
+        <table>
+            <thead><tr><th>Voce</th><th>Valore</th></tr></thead>
+            <tbody>
+                <tr><td><code>IMAGE QUALITY</code></td><td><code>FINE+RAW</code>: ogni scatto salva un JPEG e un RAW</td></tr>
+                <tr><td><code>IMAGE SIZE</code></td><td><code>L</code>, la più grande</td></tr>
+                <tr><td><code>RAW RECORDING</code></td><td>da leggere (il corso consiglia <code>LOSSLESS COMPRESSED</code>, pag. 128)</td></tr>
+                <tr><td><code>DYNAMIC RANGE</code></td><td><code>DR100</code> (pag. 139)</td></tr>
+                <tr><td><code>WHITE BALANCE</code></td><td><code>AUTO</code></td></tr>
+                <tr><td><code>FILM SIMULATION DIAL SETTING</code></td><td>ricetta in <code>FS3</code> da identificare (pag. 130)</td></tr>
+                <tr><td>Grana, <code>COLOR CHROME EFFECT</code>, colore, nitidezza, <code>CLARITY</code></td><td>spenti o a 0</td></tr>
+            </tbody>
+        </table>
+
+        <h2 id="q-menu">Menu rapido</h2>
+        <p>Si apre con <span class="comando" role="button" tabindex="0" data-c="q"><code>Q</code></span> e si modifica in
+        <code>SET UP</code> > <code>BUTTON/DIAL SETTING</code> > <code>EDIT/SAVE QUICK MENU</code> (pag. 311). Ha quattro
+        caselle: una con la lettera <code>A</code>, da identificare, poi <code>WHITE BALANCE</code>, <code>LCD BRIGHTNESS</code>
+        e <code>TOUCH SCREEN MODE</code>, che è su <code>OFF</code>.</p>
+
+        <h2 id="da-leggere">Ancora da leggere sulla fotocamera</h2>
+        <ul>
+            <li>I valori di <code>AUTO2</code> e <code>AUTO3</code>.</li>
+            <li><code>FOCUS CHECK</code> e <code>RAW RECORDING</code>.</li>
+            <li>La ricetta in <code>FS3</code>, che nella schermata completa compare con un'icona con le lettere N e S.</li>
+            <li>La voce della casella con la <code>A</code> nel menu rapido.</li>
+        </ul>
+
+        <footer class="piede">Il codice è sotto licenza AGPL-3.0, i testi sotto CC BY-SA 4.0 ·
+            <a href="https://github.com/AlbGri/fotografia">Sorgenti su GitHub</a></footer>
+    </main>
+</div>
+<button type="button" class="btn fab" id="apri-mappa">Mappa</button>
+</body>
+</html>
