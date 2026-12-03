@@ -64,3 +64,4 @@
 /* gli esercizi si contano da 1 a 8 attraverso le sezioni */
 .percorso { counter-reset: passo; }
 .percorso .passi { counter-reset: none; }
+.sc-senza-bordo { stroke: none; }
