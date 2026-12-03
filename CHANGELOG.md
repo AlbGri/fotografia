@@ -5,6 +5,7 @@ Il manuale si aggiorna di continuo, quindi le voci sono per data.
 ## 2026-12-04
 
 - Le pagine che citano il manuale Fujifilm hanno il link al PDF e spiegano come trovare la pagina giusta sul telefono.
+- I testi sono scritti come un manuale, senza la prima persona, e la pagina "La mia configurazione" ora si chiama "Configurazione".
 
 ## 2026-12-03
 
