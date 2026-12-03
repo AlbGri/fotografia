@@ -50,29 +50,30 @@ const VISTE = {
         <circle class="sc-parte" data-c="disp-back" cx="252" cy="123" r="6"/>` },
 };
 
+// comando: vista, nome, dove si trova, sezione della pagina I comandi che lo spiega
 const COMANDI = {
-    'ghiera-film': ['alto', 'Ghiera Film Simulation', 'In alto a sinistra del mirino, con le scritte PROVIA, Velvia, FS1... e C.'],
-    'ghiera-tempi': ['alto', 'Ghiera dei tempi', 'In alto a destra del mirino, la più grande: 250, 500, la A rossa, T.'],
-    'levetta-auto': ['alto', 'Levetta AUTO', 'Attaccata alla ghiera dei tempi, sul lato verso l\'obiettivo.'],
-    'accensione': ['alto', 'Leva ON/OFF', 'L\'anello intorno al pulsante di scatto.'],
-    'scatto': ['alto', 'Pulsante di scatto', 'In alto a destra, sotto l\'indice. A metà mette a fuoco, in fondo scatta.'],
-    'fn': ['alto', 'Pulsante Fn', 'Il pulsantino fra il pulsante di scatto e la ghiera della compensazione.'],
-    'ghiera-compensazione': ['alto', 'Ghiera della compensazione', 'Nell\'angolo in alto a destra, dietro: numeri con + e -, e C.'],
-    'ghiera-anteriore': ['fronte', 'Ghiera anteriore', 'Sul davanti dell\'impugnatura, appena sotto il pulsante di scatto: la giri con l\'indice.'],
-    'sblocco-obiettivo': ['fronte', 'Pulsante di sblocco dell\'obiettivo', 'Accanto all\'attacco, dal lato dell\'impugnatura: premuto, l\'obiettivo gira e si stacca.'],
-    'selettore-fuoco': ['fronte', 'Selettore della messa a fuoco', 'Sul davanti, in basso accanto all\'attacco, dal lato opposto all\'impugnatura: S, C, M.'],
-    'mirino': ['retro', 'Mirino', 'Si accende da solo quando avvicini l\'occhio.'],
-    'ghiera-posteriore': ['retro', 'Ghiera posteriore', 'Sul retro, in alto a destra fra AE-L e AF-L: la giri con il pollice.'],
-    'schermo': ['retro', 'Schermo', 'Lo schermo posteriore, inclinabile.'],
-    'drive': ['retro', 'Pulsante DRIVE', 'In alto a sinistra sul retro, con il cestino.'],
-    'riproduzione': ['retro', 'Pulsante di riproduzione', 'In alto a sinistra sul retro, accanto al cestino, con il triangolo.'],
-    'view-mode': ['retro', 'Pulsante VIEW MODE', 'A destra del mirino.'],
-    'ae-l': ['retro', 'Pulsante AE-L', 'A sinistra della ghiera posteriore. Nella tua configurazione mette a fuoco (AF-ON).'],
-    'af-l': ['retro', 'Pulsante AF-L', 'A destra della ghiera posteriore. Nella tua configurazione sceglie la Film Simulation.'],
-    'q': ['retro', 'Pulsante Q', 'Sul bordo destro del retro, dove appoggi il pollice.'],
-    'levetta': ['retro', 'Levetta', 'Il piccolo joystick sul retro: sposta il punto di fuoco e si muove nei menu.'],
-    'menu-ok': ['retro', 'Pulsante MENU/OK', 'Sotto la levetta: apre i menu e conferma.'],
-    'disp-back': ['retro', 'Pulsante DISP/BACK', 'Il più in basso a destra: torna indietro di un passo nei menu.'],
+    'ghiera-film': ['alto', 'Ghiera Film Simulation', 'In alto a sinistra del mirino, con le scritte PROVIA, Velvia, FS1... e C.', 'film'],
+    'ghiera-tempi': ['alto', 'Ghiera dei tempi', 'In alto a destra del mirino, la più grande: 250, 500, la A rossa, T.', 'tempi'],
+    'levetta-auto': ['alto', 'Levetta AUTO', 'Attaccata alla ghiera dei tempi, sul lato verso l\'obiettivo.', 'auto-fuoco'],
+    'accensione': ['alto', 'Leva ON/OFF', 'L\'anello intorno al pulsante di scatto.', 'altri'],
+    'scatto': ['alto', 'Pulsante di scatto', 'In alto a destra, sotto l\'indice. A metà mette a fuoco, in fondo scatta.', 'altri'],
+    'fn': ['alto', 'Pulsante Fn', 'Il pulsantino fra il pulsante di scatto e la ghiera della compensazione.', 'pulsanti'],
+    'ghiera-compensazione': ['alto', 'Ghiera della compensazione', 'Nell\'angolo in alto a destra, dietro: numeri con + e -, e C.', 'compensazione'],
+    'ghiera-anteriore': ['fronte', 'Ghiera anteriore', 'Sul davanti dell\'impugnatura, appena sotto il pulsante di scatto: la giri con l\'indice.', 'ghiere'],
+    'sblocco-obiettivo': ['fronte', 'Pulsante di sblocco dell\'obiettivo', 'Accanto all\'attacco, dal lato dell\'impugnatura: premuto, l\'obiettivo gira e si stacca.', 'altri'],
+    'selettore-fuoco': ['fronte', 'Selettore della messa a fuoco', 'Sul davanti, in basso accanto all\'attacco, dal lato opposto all\'impugnatura: S, C, M.', 'auto-fuoco'],
+    'mirino': ['retro', 'Mirino', 'Si accende da solo quando avvicini l\'occhio.', 'altri'],
+    'ghiera-posteriore': ['retro', 'Ghiera posteriore', 'Sul retro, in alto a destra fra AE-L e AF-L: la giri con il pollice.', 'ghiere'],
+    'schermo': ['retro', 'Schermo', 'Lo schermo posteriore, inclinabile.', 'altri'],
+    'drive': ['retro', 'Pulsante DRIVE', 'In alto a sinistra sul retro, con il cestino.', 'pulsanti'],
+    'riproduzione': ['retro', 'Pulsante di riproduzione', 'In alto a sinistra sul retro, accanto al cestino, con il triangolo.', 'pulsanti'],
+    'view-mode': ['retro', 'Pulsante VIEW MODE', 'A destra del mirino.', 'altri'],
+    'ae-l': ['retro', 'Pulsante AE-L', 'A sinistra della ghiera posteriore. Nella tua configurazione mette a fuoco (AF-ON).', 'pulsanti'],
+    'af-l': ['retro', 'Pulsante AF-L', 'A destra della ghiera posteriore. Nella tua configurazione sceglie la Film Simulation.', 'pulsanti'],
+    'q': ['retro', 'Pulsante Q', 'Sul bordo destro del retro, dove appoggi il pollice.', 'pulsanti'],
+    'levetta': ['retro', 'Levetta', 'Il piccolo joystick sul retro: sposta il punto di fuoco e si muove nei menu.', 'pulsanti'],
+    'menu-ok': ['retro', 'Pulsante MENU/OK', 'Sotto la levetta: apre i menu e conferma.', 'pulsanti'],
+    'disp-back': ['retro', 'Pulsante DISP/BACK', 'Il più in basso a destra: torna indietro di un passo nei menu.', 'pulsanti'],
 };
 
 const scheda = document.createElement('div');
@@ -101,7 +102,33 @@ function chiudi() {
     aperto = null;
 }
 
+// Viste intere (<figure class="schema-intero" data-vista="...">): accanto l'elenco dei comandi di quella vista,
+// che porta alla spiegazione; passando su una voce o su una parte del disegno, la parte si accende
+function disegnaViste() {
+    for (const figura of document.querySelectorAll('figure.schema-intero')) {
+        const vista = VISTE[figura.dataset.vista];
+        const voci = Object.entries(COMANDI).filter(([, v]) => v[0] === figura.dataset.vista);
+        figura.innerHTML = `<figcaption>${vista.titolo}</figcaption><svg viewBox="0 0 320 140" role="img" aria-label="${vista.titolo}">`
+            + vista.svg + '</svg><ul class="legenda">'
+            + voci.map(([c, [, nome, , sezione]]) => `<li><a href="#${sezione}" data-c="${c}">${nome}</a></li>`).join('') + '</ul>';
+        const accendi = (c, si) => {
+            figura.querySelector(`svg [data-c="${c}"]`).classList.toggle('evidente', si);
+            figura.querySelector(`.legenda [data-c="${c}"]`).classList.toggle('acceso', si);
+        };
+        for (const el of figura.querySelectorAll('[data-c]')) {
+            el.addEventListener('mouseenter', () => accendi(el.dataset.c, true));
+            el.addEventListener('mouseleave', () => accendi(el.dataset.c, false));
+            el.addEventListener('focus', () => accendi(el.dataset.c, true));
+            el.addEventListener('blur', () => accendi(el.dataset.c, false));
+        }
+        for (const parte of figura.querySelectorAll('svg [data-c]')) {
+            parte.addEventListener('click', () => figura.querySelector(`.legenda [data-c="${parte.dataset.c}"]`).click());
+        }
+    }
+}
+
 document.addEventListener('DOMContentLoaded', () => {
+    disegnaViste();
     document.body.append(scheda);
     for (const pulsante of document.querySelectorAll('.comando')) {
         // col mouse basta passarci sopra; col dito il tocco apre e un secondo tocco chiude

@@ -28,3 +28,13 @@
 .sc-foro { fill: var(--surface); stroke: var(--line); }
 .sc-parte.evidente { fill: var(--accent); stroke: var(--ink); stroke-width: 2; }
 .sc-testo { fill: var(--muted); font: 11px var(--sans); text-anchor: middle; }
+
+/* Le tre viste intere della pagina I comandi, affiancate sul computer */
+.schemi { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 8px; margin: 8px 0 12px; }
+.schema-intero { margin: 0; padding: 8px 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 6px; }
+.schema-intero figcaption { color: var(--muted); font-size: .88rem; }
+.schema-intero svg { display: block; width: 100%; margin: 4px 0 6px; }
+.schema-intero svg [data-c] { cursor: pointer; }
+.documento .legenda { display: flex; flex-wrap: wrap; gap: 2px 12px; margin: 0; padding: 0; list-style: none; font-size: .92rem; }
+.legenda a { color: inherit; text-underline-offset: 2px; }
+.legenda a.acceso { background-image: var(--evidenzia); color: var(--segno); }

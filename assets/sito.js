@@ -6,7 +6,7 @@
 const GRUPPI = [
     { nome: 'Per cominciare', pagine: [
         { file: 'primo-scatto', titolo: 'Primo scatto', nota: 'Dalla fotocamera spenta alla foto ingrandita per controllarla.', pronta: true },
-        { file: 'comandi', titolo: 'I comandi', nota: 'Dove sono ghiere e pulsanti, cosa leggere, come verificare.', pronta: false },
+        { file: 'comandi', titolo: 'I comandi', nota: 'Dove sono ghiere e pulsanti, cosa leggere, come verificare.', pronta: true },
         { file: 'configurazione', titolo: 'La mia configurazione', nota: 'Come ho impostato la fotocamera e dove si cambia.', pronta: false },
     ] },
     { nome: 'Capire', pagine: [

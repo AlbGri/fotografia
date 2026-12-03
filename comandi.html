@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="it" data-pagina="comandi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'self'">
+    <title>I comandi · Fotografia</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/caratteri/caratteri.css">
+    <link rel="stylesheet" href="assets/stile-comune.css">
+    <link rel="stylesheet" href="assets/fotografia.css">
+    <script src="assets/sito.js"></script>
+    <script src="assets/schemi.js" defer></script>
+</head>
+<body>
+<header class="barra">
+    <a class="marchio" href="./">Fotografia</a>
+    <span class="briciole"></span>
+    <span class="controlli"><button type="button" class="btn tema" id="tema" aria-label="Passa al tema scuro"><i></i><span class="et">Scuro</span></button></span>
+</header>
+<div class="pagina">
+    <nav id="mappa" aria-label="Mappa del sito"></nav>
+    <main class="documento">
+        <h1>I comandi</h1>
+        <p>Dove sono ghiere e pulsanti della X-T30 III, cosa leggere su ciascuno e come capire dal display che hai fatto
+        bene. Le funzioni sono quelle della mia configurazione, e i numeri di pagina rimandano al manuale ufficiale.</p>
+
+        <h2 id="schemi">Dove sono</h2>
+        <p>Passa con il mouse su un nome o su una parte del disegno per vederla in giallo. Toccandola vai alla spiegazione.</p>
+        <div class="schemi">
+            <figure class="schema-intero" data-vista="alto"></figure>
+            <figure class="schema-intero" data-vista="fronte"></figure>
+            <figure class="schema-intero" data-vista="retro"></figure>
+        </div>
+
+        <h2 id="tempi">Ghiera dei tempi</h2>
+        <p>È la <span class="comando" role="button" tabindex="0" data-c="ghiera-tempi">ghiera grande a destra del mirino</span>.
+        Decide il tempo di scatto, cioè per quanto tempo entra la luce. I numeri sono frazioni di secondo (pag. 4).</p>
+        <table>
+            <thead><tr><th>Posizione</th><th>Cosa vuol dire</th></tr></thead>
+            <tbody>
+                <tr><td><code>A</code> rossa</td><td>Il tempo lo sceglie la fotocamera.</td></tr>
+                <tr><td><code>250</code></td><td>1/250 di secondo, sempre. Abbastanza breve da fermare il tremolio delle mani e un insetto che cammina piano.</td></tr>
+                <tr><td><code>500</code></td><td>1/500 di secondo, sempre. Entra metà della luce di 250, ma si ferma anche un fiore mosso dal vento.</td></tr>
+                <tr><td>Gli altri numeri</td><td>Stessa regola: <code>1000</code> è 1/1000, <code>60</code> è 1/60.</td></tr>
+                <tr><td><code>T</code></td><td>Il tempo si sceglie con una ghiera di comando, anche valori che sulla ghiera non ci sono (pag. 75).</td></tr>
+                <tr><td><code>B</code></td><td>Posa: la fotocamera scatta finché tieni premuto il pulsante, fino a 60 minuti. Serve il treppiede (pag. 80).</td></tr>
+            </tbody>
+        </table>
+
+        <h3 id="modi">Da cosa dipende la lettera P, S, A o M</h3>
+        <p>La X-T30 III non ha una ghiera dei modi. Con la levetta AUTO fuori da <code>AUTO</code>, la lettera sul display
+        dipende da chi sceglie il tempo e da chi sceglie il diaframma (pag. 71-78).</p>
+        <table>
+            <thead><tr><th>Ghiera dei tempi</th><th>Diaframma</th><th>Sul display</th><th>Nome</th></tr></thead>
+            <tbody>
+                <tr><td><code>A</code></td><td>automatico</td><td><code>P</code></td><td>programma</td></tr>
+                <tr><td><code>A</code></td><td>scelto da te</td><td><code>A</code></td><td>priorità di diaframmi</td></tr>
+                <tr><td>un numero</td><td>automatico</td><td><code>S</code></td><td>priorità di tempi</td></tr>
+                <tr><td>un numero</td><td>scelto da te</td><td><code>M</code></td><td>manuale</td></tr>
+            </tbody>
+        </table>
+        <p>Con lo zoom il diaframma diventa automatico quando, girando la ghiera anteriore sul diaframma, vai oltre il numero
+        più alto (pag. 320). Con il macro il diaframma lo scegli sempre tu, sull'anello dell'obiettivo. Con la ghiera dei
+        tempi su <code>A</code> sei quindi in priorità di diaframmi, con <code>250</code> in manuale.</p>
+        <p><span class="et-passo">Verifica</span>la lettera nel riquadro in basso a sinistra del display.</p>
+
+        <h2 id="auto-fuoco" data-mappa="Levetta AUTO e fuoco">Levetta AUTO e selettore della messa a fuoco</h2>
+        <p>Hanno nomi simili ma fanno due lavori diversi, e ogni posizione dell'una va bene con ogni posizione dell'altro.</p>
+        <ul>
+            <li>La <span class="comando" role="button" tabindex="0" data-c="levetta-auto">levetta AUTO</span>, attaccata alla
+                ghiera dei tempi, decide chi sceglie la luce della foto. Su <code>AUTO</code> la fotocamera decide tempo,
+                diaframma e ISO, e la ghiera dei tempi non conta. Fuori da <code>AUTO</code> decidono le ghiere (pag. 8).
+                Sul display vedi in un caso il simbolo della scena, nell'altro la lettera P, S, A o M.</li>
+            <li>Il <span class="comando" role="button" tabindex="0" data-c="selettore-fuoco">selettore della messa a fuoco</span>,
+                sul davanti, decide come la fotocamera mette a fuoco (pag. 83). Con <code>S</code> mette a fuoco quando premi
+                a metà e si ferma lì, per i soggetti fermi. Con <code>C</code> continua a inseguire il soggetto finché tieni
+                premuto a metà, per quelli che si muovono. Con <code>M</code> metti a fuoco tu con l'anello dell'obiettivo,
+                ed è la posizione per il macro. Sul display compare <code>AF-S</code>, <code>AF-C</code> o <code>MF</code>.</li>
+        </ul>
+        <p>Con la levetta su <code>AUTO</code>, girare la ghiera anteriore cambia il tipo di scena, per esempio da
+        <code>AUTO</code> a ritratto o a fiori (pag. 70). Se in automatico le foto escono strane, controlla quale scena è indicata.</p>
+
+        <h2 id="compensazione">Ghiera della compensazione</h2>
+        <p>È la <span class="comando" role="button" tabindex="0" data-c="ghiera-compensazione">ghiera nell'angolo in alto a destra</span>.
+        Rende la foto più chiara o più scura di come la farebbe la fotocamera (pag. 7, 99).</p>
+        <ul>
+            <li><code>0</code> lascia fare alla fotocamera.</li>
+            <li><code>+1</code>, <code>+2</code> schiariscono, per esempio un fiore bianco che in foto viene grigio.</li>
+            <li><code>-1</code>, <code>-2</code> scuriscono, per esempio un soggetto scuro che viene slavato.</li>
+            <li><code>C</code> passa il compito alla ghiera posteriore, come nella mia configurazione.</li>
+        </ul>
+        <p><span class="et-passo">Sul display</span>il simbolo più e meno con il valore, per esempio <code>±0.0</code>.
+        Cambiando il valore, l'inquadratura si schiarisce o si scurisce subito.</p>
+
+        <h2 id="film">Ghiera Film Simulation</h2>
+        <p>È la <span class="comando" role="button" tabindex="0" data-c="ghiera-film">ghiera a sinistra del mirino</span>.
+        Cambia i colori dei JPEG, mentre il file RAW resta com'è (pag. 5).</p>
+        <ul>
+            <li><code>PROVIA</code> colori standard, <code>Velvia</code> colori accesi, <code>ASTIA</code> colori morbidi,
+                <code>CLASSIC CHROME</code> colori smorzati, <code>REALA ACE</code> colori fedeli, <code>ACROS</code> bianco e nero.</li>
+            <li><code>FS1</code>, <code>FS2</code>, <code>FS3</code> sono tre ricette personali, impostate in
+                <code>IMAGE QUALITY SETTING</code> > <code>FILM SIMULATION DIAL SETTING</code>. La mia ghiera oggi è su <code>FS3</code>.</li>
+            <li><code>C</code> usa la simulazione scelta dal menu o con il pulsante AF-L.</li>
+        </ul>
+        <p><span class="et-passo">Sul display</span>nella schermata completa, la casella <code>FILM</code> con l'icona della simulazione.</p>
+
+        <h2 id="ghiere">Ghiere anteriore e posteriore</h2>
+        <h3 id="anteriore">Ghiera anteriore</h3>
+        <p>È la <span class="comando" role="button" tabindex="0" data-c="ghiera-anteriore">rotellina sul davanti</span>,
+        sotto il pulsante di scatto, e si gira con l'indice. Nella mia configurazione cambia a turno tempo, diaframma e ISO,
+        e ogni pressione al centro passa alla voce successiva (pag. 10, 312). In basso sul display i valori che puoi cambiare
+        sono azzurri, e quello evidenziato è quello che la ghiera cambia in quel momento.</p>
+        <ul>
+            <li>Sul tempo la ghiera conta solo con la ghiera dei tempi su <code>T</code>. In programma <code>P</code> sposta
+                insieme tempo e diaframma, lasciando uguale la luce della foto (pag. 72).</li>
+            <li>Sul diaframma funziona con lo zoom. Con il macro non fa niente, perché il diaframma è sull'anello.</li>
+            <li>Sull'ISO funziona sempre. Girata per sbaglio, porta l'ISO fuori da <code>AUTO1</code>: a me è finito
+                su <code>L 80</code>, con un tempo di 1,3 secondi e foto mosse.</li>
+        </ul>
+        <h3 id="posteriore">Ghiera posteriore</h3>
+        <p>È la <span class="comando" role="button" tabindex="0" data-c="ghiera-posteriore">rotellina sul retro</span>,
+        in alto a destra fra AE-L e AF-L, e si gira con il pollice.</p>
+        <ul>
+            <li>Girata, cambia la compensazione, ma solo con la ghiera della compensazione su <code>C</code>.</li>
+            <li>Premuta, ingrandisce la zona di fuoco (<code>FOCUS CHECK</code>), e una seconda pressione torna alla vista
+                normale (pag. 167).</li>
+            <li>Mentre guardi le foto, girata verso destra le ingrandisce (pag. 231).</li>
+            <li>Nei menu sceglie le voci, mentre la ghiera anteriore cambia scheda (pag. 27).</li>
+        </ul>
+
+        <h2 id="iso">ISO: AUTO1, AUTO2, AUTO3</h2>
+        <p>L'ISO non ha una ghiera. Si sceglie dal menu o con la ghiera anteriore sulla voce ISO. Con un programma AUTO la
+        fotocamera alza l'ISO solo quanto serve per non scendere sotto il tempo minimo, e oltre l'ISO massimo allunga il
+        tempo (pag. 97).</p>
+        <table>
+            <thead><tr><th>Programma</th><th>ISO massimo</th><th>Tempo minimo</th></tr></thead>
+            <tbody>
+                <tr><td><code>AUTO1</code></td><td>1600</td><td>1/250</td></tr>
+                <tr><td><code>AUTO2</code></td><td>da leggere</td><td>da leggere</td></tr>
+                <tr><td><code>AUTO3</code></td><td>da leggere</td><td>da leggere</td></tr>
+            </tbody>
+        </table>
+        <h3 id="auto2">Scegliere AUTO2 e controllarlo</h3>
+        <ol class="passi">
+            <li><p>Premi <span class="comando" role="button" tabindex="0" data-c="menu-ok"><code>MENU/OK</code></span>, vai nella
+                scheda <code>SHOOTING SETTING</code>, scegli <code>ISO</code> > <code>AUTO2</code> e premi <code>MENU/OK</code> (pag. 96).
+                In alternativa porta la ghiera anteriore sulla voce ISO e girala finché compare <code>A2</code>.</p>
+                <p><span class="et-passo">Sul display</span><code>ISO A2</code> seguito dal valore in uso in quel momento.
+                <code>ISO A1 1600</code> vuol dire AUTO1, e in quel momento ISO 1600.</p></li>
+            <li><p>Per leggere o cambiare i valori, nello stesso menu evidenzia <code>AUTO2</code> e spingi la
+                <span class="comando" role="button" tabindex="0" data-c="levetta">levetta</span> a destra. Compaiono
+                <code>DEFAULT SENSITIVITY</code>, <code>MAX. SENSITIVITY</code> e <code>MIN. SHUTTER SPEED</code> (pag. 97).</p>
+                <p><span class="et-passo">Verifica</span>in una stanza poco illuminata il tempo sul display resta uguale o più
+                breve del tempo minimo, finché l'ISO non arriva al massimo.</p></li>
+        </ol>
+
+        <h2 id="pulsanti">I pulsanti sul retro e Fn</h2>
+        <ul>
+            <li><span class="comando" role="button" tabindex="0" data-c="menu-ok"><code>MENU/OK</code></span> apre i menu e
+                conferma. Con la <span class="comando" role="button" tabindex="0" data-c="levetta">levetta</span> a sinistra
+                entri nella colonna delle schede, su e giù cambi scheda, a destra entri nella scheda (pag. 27). Mentre scatti, la
+                levetta sposta il punto di fuoco.</li>
+            <li><span class="comando" role="button" tabindex="0" data-c="disp-back"><code>DISP/BACK</code></span> nei menu torna
+                indietro. Mentre scatti, sullo schermo passa fra tre schermate: le indicazioni normali, nessuna indicazione,
+                e la schermata completa con tutte le impostazioni (pag. 21-22).</li>
+            <li><span class="comando" role="button" tabindex="0" data-c="q"><code>Q</code></span> apre il menu rapido. Nel mio ci
+                sono quattro caselle, fra cui bilanciamento del bianco, luminosità dello schermo e uso del tocco: la levetta
+                sceglie la casella e la ghiera posteriore la cambia.</li>
+            <li>Il <span class="comando" role="button" tabindex="0" data-c="riproduzione">pulsante con il triangolo</span> mostra
+                le foto (pag. 54). Quello accanto, <span class="comando" role="button" tabindex="0" data-c="drive"><code>DRIVE</code></span>,
+                mentre scatti sceglie fra scatto singolo, raffica e video; mentre guardi le foto, con il simbolo del cestino,
+                cancella quella mostrata (pag. 7, 57).</li>
+            <li><span class="comando" role="button" tabindex="0" data-c="ae-l"><code>AE-L</code></span> nella mia configurazione
+                mette a fuoco finché lo tieni premuto (<code>AF-ON</code>), come la mezza pressione del pulsante di scatto.</li>
+            <li><span class="comando" role="button" tabindex="0" data-c="af-l"><code>AF-L</code></span> nella mia configurazione
+                sceglie la Film Simulation, con la ghiera Film Simulation su <code>C</code>.</li>
+            <li><span class="comando" role="button" tabindex="0" data-c="fn"><code>Fn</code></span>, in alto, nella mia
+                configurazione non ha funzioni.</li>
+        </ul>
+
+        <h2 id="altri">Altri comandi</h2>
+        <ul>
+            <li>La <span class="comando" role="button" tabindex="0" data-c="accensione">leva ON/OFF</span>, intorno al pulsante
+                di scatto, accende e spegne. Da spenta, la fotocamera conserva le impostazioni.</li>
+            <li>Il <span class="comando" role="button" tabindex="0" data-c="scatto">pulsante di scatto</span>, premuto a metà,
+                mette a fuoco e fissa la luce della foto finché lo tieni lì. Premuto in fondo scatta (pag. 53).</li>
+            <li>Il <span class="comando" role="button" tabindex="0" data-c="sblocco-obiettivo">pulsante di sblocco</span>, accanto
+                all'attacco, si tiene premuto per girare e togliere l'obiettivo (pag. 37).</li>
+            <li>Il <span class="comando" role="button" tabindex="0" data-c="mirino">mirino</span> si accende da solo quando avvicini
+                l'occhio, e lo schermo si spegne (pag. 19). Il pulsante
+                <span class="comando" role="button" tabindex="0" data-c="view-mode"><code>VIEW MODE</code></span> cambia questo
+                comportamento, per esempio per usare solo lo schermo (pag. 18).</li>
+        </ul>
+
+        <footer class="piede">Il codice è sotto licenza AGPL-3.0, i testi sotto CC BY-SA 4.0 ·
+            <a href="https://github.com/AlbGri/fotografia">Sorgenti su GitHub</a></footer>
+    </main>
+</div>
+<button type="button" class="btn fab" id="apri-mappa">Mappa</button>
+</body>
+</html>
