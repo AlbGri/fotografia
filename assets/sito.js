@@ -30,7 +30,11 @@ try { temaScelto = localStorage.getItem(CHIAVE_TEMA); } catch (e) { /* archivio 
 if (temaScelto) document.documentElement.dataset.tema = temaScelto;
 const scuro = () => (temaScelto || (matchMedia('(prefers-color-scheme: dark)').matches ? 'scuro' : 'chiaro')) === 'scuro';
 
+// La barra del telefono prende il colore della barra del sito; con il tema scelto a mano vale quello
+const BARRA = { chiaro: '#f4f6fa', scuro: '#232025' }; // stile:consentito: colori di --surface, servono come testo nei meta
+
 function aggiornaTema() {
+    if (temaScelto) for (const m of document.querySelectorAll('meta[name="theme-color"]')) m.content = BARRA[temaScelto];
     const pulsante = document.getElementById('tema');
     pulsante.querySelector('.et').textContent = scuro() ? 'Chiaro' : 'Scuro';
     pulsante.setAttribute('aria-label', 'Passa al tema ' + (scuro() ? 'chiaro' : 'scuro'));
@@ -96,3 +100,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     aggiornaTema();
 });
+
+// Copia del sito sul telefono per usarlo senza rete (sw.js)
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => undefined);
