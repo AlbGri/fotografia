@@ -16,3 +16,4 @@ Prima pubblicazione, su https://fotografia.albgri.com.
 - "Cambio obiettivo" elenca cosa sistemare quando si passa da un obiettivo all'altro.
 - "Fuji o telefono" spiega quando conviene il telefono e quando la Fuji dà altro.
 - Il sito funziona anche senza rete e si può installare sulla schermata Home del telefono.
+- Le pagine raccolgono le impostazioni lette sulla fotocamera e spiegano come avere tutto nitido un soggetto piccolo e come scattare con la fotocamera appoggiata.
