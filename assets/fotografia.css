@@ -11,7 +11,6 @@
 .passi :not(pre) > code { background: var(--bg); }
 /* "Sul display", "Verifica": etichette da trovare scorrendo con la fotocamera in mano */
 .et-passo { margin-right: 6px; color: var(--muted); font-size: .88rem; font-weight: 700; }
-.inizio { margin: 10px 0 4px; }
 
 /* Nome di un comando nel testo: si tocca (o si sorvola) e compare lo schema con il comando evidenziato */
 .comando { cursor: pointer; text-decoration: underline dotted 1.5px; text-underline-offset: 3px; }
