@@ -38,3 +38,16 @@
 .documento .legenda { display: flex; flex-wrap: wrap; gap: 2px 12px; margin: 0; padding: 0; list-style: none; font-size: .92rem; }
 .legenda a { color: inherit; text-underline-offset: 2px; }
 .legenda a.acceso { background-image: var(--evidenzia); color: var(--segno); }
+
+/* Calcolatore di "Perche' la foto cambia" */
+.calcolatore { margin: 8px 0 12px; }
+.calcolatore .scelte p { margin-bottom: 8px; }
+.calcolatore .segmenti { flex-wrap: wrap; }
+.calcolatore input[type="range"] { width: 100%; max-width: 420px; accent-color: var(--ink); }
+.formica { display: block; width: 100%; max-width: 520px; margin: 6px 0 8px; }
+.fascia { fill: var(--accent); }
+/* senza riempimento, cosi' la fascia nitida si vede attraverso il corpo. Il disegno c'e' due volte: sotto con un
+   alone del colore della pagina, che nello scuro stacca le linee chiare dal giallo, sopra con le linee.
+   Le forme non hanno stili propri: li ereditano dal gruppo esterno o dalla copia (use) */
+.f-alone { fill: none; stroke: var(--bg); stroke-width: 5; stroke-linecap: round; }
+.f-linee { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-linecap: round; }

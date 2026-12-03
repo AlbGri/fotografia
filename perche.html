@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it" data-pagina="perche">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'self'">
+    <title>Perché la foto cambia · Fotografia</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="assets/caratteri/caratteri.css">
+    <link rel="stylesheet" href="assets/stile-comune.css">
+    <link rel="stylesheet" href="assets/fotografia.css">
+    <script src="assets/sito.js"></script>
+    <script src="assets/perche.js" defer></script>
+</head>
+<body>
+<header class="barra">
+    <a class="marchio" href="./">Fotografia</a>
+    <span class="briciole"></span>
+    <span class="controlli"><button type="button" class="btn tema" id="tema" aria-label="Passa al tema scuro"><i></i><span class="et">Scuro</span></button></span>
+</header>
+<div class="pagina">
+    <nav id="mappa" aria-label="Mappa del sito"></nav>
+    <main class="documento">
+        <h1>Perché la foto cambia</h1>
+        <p>Tre impostazioni decidono come viene una foto. Il diaframma è il foro da cui entra la luce, il tempo è quanto
+        resta aperto, l'ISO è quanto la fotocamera amplifica la luce che arriva. Questa pagina parte da una foto vera e
+        da lì spiega cosa cambia muovendo ciascuna.</p>
+
+        <h2 id="formica">La formica a f/2.8</h2>
+        <p>Con il macro a f/2.8 ho fotografato una formica inquadrandola lungo il corpo, con la testa verso l'obiettivo.
+        La testa era nitida e le zampe posteriori già sfocate. Non avevo sbagliato niente: a quella distanza, a f/2.8,
+        la parte nitida della scena è spessa meno di un millimetro, e la formica è lunga quasi un centimetro.</p>
+
+        <h3 id="profondita">Profondità di campo</h3>
+        <p>La fotocamera mette a fuoco su un piano, e la scena resta nitida per un piccolo spessore davanti e dietro quel
+        piano. Questo spessore si chiama profondità di campo, e da vicino è sottilissimo. Lo cambiano due cose.</p>
+        <ul>
+            <li>Il diaframma. Più il numero è alto, più la zona nitida è spessa: a f/8 è quasi tre volte quella di f/2.8,
+                a f/11 quattro volte.</li>
+            <li>La distanza. Allontanandosi la zona nitida si ispessisce in fretta, ma il soggetto diventa più piccolo nella foto.</li>
+        </ul>
+        <p>L'angolazione non cambia lo spessore, ma decide quanto soggetto ci sta dentro. Fotografata di fianco, la formica
+        ha tutto il corpo alla stessa distanza dall'obiettivo e resta nitida anche a f/2.8. Fotografata lungo il corpo, la
+        testa e la coda sono a distanze diverse, e la zona nitida ne copre solo un pezzo. Per un insetto, mettersi di
+        fianco conta più che chiudere il diaframma.</p>
+
+        <h2 id="prova">Prova con i numeri</h2>
+        <p>Scegli diaframma, tempo e luce, e quanto è largo ciò che inquadri. Il disegno mostra la formica vista di lato,
+        lunga 8 mm, con l'obiettivo a sinistra e il fuoco sulla testa: la fascia gialla è la parte nitida. I numeri sono stime,
+        calcolate con la formula usata di solito per il macro e con la mia configurazione (<code>AUTO1</code>, ISO da 160
+        a 1600, tempo minimo 1/250).</p>
+        <div class="scheda calcolatore">
+            <div class="scelte">
+                <p><span class="etichetta">Diaframma</span>
+                    <span class="segmenti" data-gruppo="diaframma"><button type="button" class="btn" data-v="2.8" aria-pressed="true">f/2.8</button><button type="button" class="btn" data-v="4" aria-pressed="false">f/4</button><button type="button" class="btn" data-v="5.6" aria-pressed="false">f/5.6</button><button type="button" class="btn" data-v="8" aria-pressed="false">f/8</button><button type="button" class="btn" data-v="11" aria-pressed="false">f/11</button><button type="button" class="btn" data-v="16" aria-pressed="false">f/16</button></span></p>
+                <p><span class="etichetta">Ghiera dei tempi</span>
+                    <span class="segmenti" data-gruppo="tempo"><button type="button" class="btn" data-v="A" aria-pressed="true">A</button><button type="button" class="btn" data-v="250" aria-pressed="false">250</button><button type="button" class="btn" data-v="500" aria-pressed="false">500</button></span></p>
+                <p><span class="etichetta">Luce</span>
+                    <span class="segmenti" data-gruppo="luce"><button type="button" class="btn" data-v="sole" aria-pressed="false">Sole</button><button type="button" class="btn" data-v="ombra" aria-pressed="true">Ombra luminosa</button><button type="button" class="btn" data-v="stanza" aria-pressed="false">Stanza</button></span></p>
+                <p><label class="etichetta" for="campo">Larghezza inquadrata: <span id="campo-valore"></span></label>
+                    <input type="range" id="campo" min="24" max="200" step="2" value="48"></p>
+            </div>
+            <svg class="formica" viewBox="0 0 320 70" role="img" aria-label="La formica vista di lato con la parte nitida">
+                <rect id="fascia" class="fascia" x="20" y="4" width="0" height="52"/>
+                <g class="f-alone"><g id="disegno-formica">
+                    <ellipse cx="35" cy="30" rx="15" ry="11"/>
+                    <ellipse cx="95" cy="30" rx="42" ry="9"/>
+                    <ellipse cx="210" cy="30" rx="70" ry="16"/>
+                    <path d="M80 36 L66 54 M95 37 L95 56 M110 36 L128 54 M80 24 L64 8 M110 24 L130 8"/>
+                </g></g>
+                <use class="f-linee" href="#disegno-formica"/>
+                <text class="sc-testo" x="35" y="68">testa</text>
+                <text class="sc-testo" x="210" y="68">dietro</text>
+            </svg>
+            <dl class="numeri">
+                <div><dt>Spessore della zona nitida</dt><dd id="r-profondita"></dd></div>
+                <div><dt>Nitida, con il fuoco sulla testa</dt><dd id="r-formica"></dd></div>
+                <div><dt>Tempo scelto o fisso</dt><dd id="r-tempo"></dd></div>
+                <div><dt>ISO</dt><dd id="r-iso"></dd></div>
+                <div><dt>Luce della foto</dt><dd id="r-luce"></dd></div>
+            </dl>
+        </div>
+        <p>Con 24 mm di larghezza la formica riempie quasi tutta la foto, e anche a f/11 la zona nitida resta sotto il
+        millimetro. Il tempo segue la notazione della Fuji: <code>250</code> vuol dire 1/250 di secondo, un numero con le
+        virgolette sono secondi.</p>
+
+        <h2 id="luce" data-mappa="La luce">Cosa succede alla luce</h2>
+        <p>Ogni passo della serie f/2.8, f/4, f/5.6, f/8, f/11, f/16 dimezza la luce che entra. Da f/2.8 a f/8 i passi
+        sono tre, quindi entra un ottavo della luce; a f/11 sono quattro, un sedicesimo. Passare da 1/250 a 1/500
+        dimezza la luce allo stesso modo. Ogni dimezzamento si chiama stop.</p>
+        <p>La luce che manca la recupera qualcun altro, e chi dipende dalla ghiera dei tempi.</p>
+        <ul>
+            <li>Con la ghiera su <code>A</code> la fotocamera alza l'ISO, fino a 1600 con <code>AUTO1</code>. Arrivata lì
+                allunga il tempo, e sotto 1/250 da vicino cominciano le foto mosse.</li>
+            <li>Con la ghiera su <code>250</code> o <code>500</code> il tempo resta fisso e la fotocamera alza l'ISO. Oltre
+                1600 non può più compensare, e la foto viene più scura.</li>
+        </ul>
+        <p>Più ISO vuol dire più grana nella foto, visibile soprattutto nelle zone scure. Oltre f/11 la foto si ammorbidisce
+        un po' per un effetto ottico, la diffrazione, quindi f/16 conviene solo quando serve davvero più zona nitida.</p>
+
+        <h2 id="sfocato-mosso">Sfocato o mosso</h2>
+        <p>Si distinguono ingrandendo la foto sulla fotocamera, con la ghiera posteriore.</p>
+        <table>
+            <thead><tr><th>Cosa vedi</th><th>Cosa è successo</th><th>Cosa fare</th></tr></thead>
+            <tbody>
+                <tr><td>Un punto nitido, e il resto che si ammorbidisce a poco a poco</td><td>Sfocato: il fuoco è caduto lì,
+                    e il resto è fuori dalla zona nitida</td><td>Sposta il fuoco sul punto giusto, mettiti di fianco al soggetto
+                    o chiudi il diaframma</td></tr>
+                <tr><td>Niente di nitido, e tutto con piccole scie nella stessa direzione</td><td>Mosso: la fotocamera si è
+                    spostata durante lo scatto</td><td>Tempo più breve, gomiti contro il corpo, un appoggio</td></tr>
+                <tr><td>Lo sfondo nitido e il soggetto con le scie</td><td>Mosso: si è spostato il soggetto, per esempio un
+                    fiore nel vento</td><td>Ghiera dei tempi su <code>500</code>, oppure aspetta che il vento cali</td></tr>
+            </tbody>
+        </table>
+
+        <footer class="piede">Il codice è sotto licenza AGPL-3.0, i testi sotto CC BY-SA 4.0 ·
+            <a href="https://github.com/AlbGri/fotografia">Sorgenti su GitHub</a></footer>
+    </main>
+</div>
+<button type="button" class="btn fab" id="apri-mappa">Mappa</button>
+</body>
+</html>
