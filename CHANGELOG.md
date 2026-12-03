@@ -1,0 +1,18 @@
+# Changelog
+
+Il manuale si aggiorna di continuo, quindi le voci sono per data.
+
+## 2026-12-03
+
+Prima pubblicazione, su https://fotografia.albgri.com.
+
+- "Primo scatto" porta dalla fotocamera spenta alla prima foto, in automatico, in priorità di diaframmi e con il macro.
+- "I comandi" mostra dove sono ghiere e pulsanti della X-T30 III, con schemi disegnati sulla fotocamera vera.
+- "La mia configurazione" raccoglie come è impostata la mia fotocamera e dove si cambia ogni voce.
+- "Perché la foto cambia" spiega diaframma, tempo e ISO, con un calcolatore della zona nitida e della luce.
+- "I due obiettivi" confronta lo zoom XC 13-33 mm con il macro 7Artisans 60 mm, che si mette a fuoco a mano.
+- "Percorso a casa" propone esercizi brevi da fare con la fotocamera in mano, con le spunte salvate nel browser.
+- "Schede sul campo" dice da dove partire con fiori, insetti e monumenti, e come correggere.
+- "Cambio obiettivo" elenca cosa sistemare quando si passa da un obiettivo all'altro.
+- "Fuji o telefono" spiega quando conviene il telefono e quando la Fuji dà altro.
+- Il sito funziona anche senza rete e si può installare sulla schermata Home del telefono.
