@@ -2,6 +2,11 @@
 
 Il manuale si aggiorna di continuo, quindi le voci sono per data.
 
+## 2026-12-08
+
+- Una casella in alto cerca in tutte le pagine, anche senza rete, e nella pagina di arrivo evidenzia le parole cercate.
+- La pagina "Parole e sigle" spiega sigle e termini tecnici, compresi quelli degli obiettivi di altre marche, con il rimando a dove se ne parla.
+
 ## 2026-12-04
 
 - Le pagine che citano il manuale Fujifilm hanno il link al PDF e spiegano come trovare la pagina giusta sul telefono.

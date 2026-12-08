@@ -6,7 +6,7 @@ Il sito: https://fotografia.albgri.com
 
 ## Cosa c'è
 
-- Nove pagine HTML, dal primo scatto alle schede da usare sul campo, con gli schemi della fotocamera, un calcolatore della zona nitida e della luce e gli esercizi da fare a casa
+- Dieci pagine HTML, dal primo scatto alle schede da usare sul campo, con gli schemi della fotocamera, un calcolatore della zona nitida e della luce, gli esercizi da fare a casa e un glossario delle sigle, più una ricerca in tutte le pagine
 - `assets/`: stile, caratteri, script e icone, tutti serviti dal sito
 - `sw.js` e `manifest.webmanifest`: la copia per usarlo senza rete e l'installazione sulla schermata Home
 
