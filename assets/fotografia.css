@@ -64,3 +64,19 @@
 .percorso { counter-reset: passo; }
 .percorso .passi { counter-reset: none; }
 .sc-senza-bordo { stroke: none; }
+
+/* Ricerca: casella nella barra e risultati sotto, nella barra fissa in alto, cosi' restano in vista anche con la
+   tastiera del telefono. Sul telefono la casella prende lo spazio libero della prima riga */
+.controlli .campo.cerca { width: 240px; padding: 3px 9px; }
+#risultati { order: 2; flex-basis: 100%; max-height: 55vh; overflow: auto; margin-top: 6px; font-size: .95rem; }
+.risultato { display: block; padding: 6px 8px; border-radius: 4px; color: inherit; text-decoration: none; }
+.risultato:hover { background: var(--surface-2); }
+.ris-dove { display: block; font-weight: 700; }
+.ris-testo { display: block; color: var(--muted); font-size: .92rem; }
+.risultato mark { background: var(--accent); color: var(--on-accent); }
+@media (max-width: 760px) {
+  .controlli { flex: 1; }
+  .controlli .campo.cerca { flex: 1; width: auto; min-width: 0; }
+}
+/* la parola raggiunta da un risultato, evidenziata dal browser con la coda #:~:text= del link */
+::target-text { background: var(--accent); color: var(--on-accent); }

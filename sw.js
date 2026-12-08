@@ -1,11 +1,11 @@
 // Copia del sito sul telefono, per usarlo senza rete. Risponde sempre con la copia salvata, se c'e', e intanto
 // la aggiorna dalla rete: una modifica pubblicata si vede dalla visita successiva.
 // Si aumenta VERSIONE quando cambia l'elenco dei file, cosi' la copia vecchia viene cancellata.
-const VERSIONE = 'fotografia-1';
+const VERSIONE = 'fotografia-2';
 const FILE = [
     './', 'index.html', 'primo-scatto.html', 'comandi.html', 'configurazione.html', 'perche.html', 'obiettivi.html',
-    'fuji-o-telefono.html', 'percorso.html', 'campo.html', 'cambio-obiettivo.html', 'manifest.webmanifest',
-    'assets/stile-comune.css', 'assets/fotografia.css', 'assets/sito.js', 'assets/schemi.js', 'assets/perche.js',
+    'fuji-o-telefono.html', 'glossario.html', 'percorso.html', 'campo.html', 'cambio-obiettivo.html',
+    'manifest.webmanifest', 'assets/stile-comune.css', 'assets/fotografia.css', 'assets/sito.js', 'assets/schemi.js', 'assets/perche.js',
     'assets/percorso.js', 'assets/icona-192.png', 'assets/icona-512.png', 'assets/caratteri/caratteri.css',
     'assets/caratteri/alegreya-latin.woff2', 'assets/caratteri/alegreya-latin-ext.woff2',
     'assets/caratteri/atkinson-next-latin.woff2', 'assets/caratteri/atkinson-next-latin-ext.woff2',
