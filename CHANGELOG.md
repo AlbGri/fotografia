@@ -2,6 +2,10 @@
 
 Il manuale si aggiorna di continuo, quindi le voci sono per data.
 
+## 2026-12-13
+
+- "I comandi" dice quando usare AUTO1, AUTO2 e AUTO3, come la fotocamera sceglie ISO e tempo, e come capire dalla foto se si sono mosse le mani o il soggetto.
+
 ## 2026-12-08
 
 - Una casella in alto cerca in tutte le pagine, anche senza rete, e nella pagina di arrivo evidenzia le parole cercate.

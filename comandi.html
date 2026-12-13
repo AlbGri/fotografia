@@ -51,11 +51,19 @@
                 <tr><td><code>180X</code></td><td>1/180 di secondo, il tempo più breve da usare con il flash.</td></tr>
                 <tr><td><code>250</code></td><td>1/250 di secondo, sempre. Abbastanza breve da fermare il tremolio delle mani e un insetto che cammina piano.</td></tr>
                 <tr><td><code>500</code></td><td>1/500 di secondo, sempre. Entra metà della luce di 250, ma si ferma anche un fiore mosso dal vento.</td></tr>
-                <tr><td>Gli altri numeri</td><td>Stessa regola: <code>1000</code> è 1/1000, <code>60</code> è 1/60.</td></tr>
+                <tr><td><code>1000</code></td><td>1/1000 di secondo, sempre. Ferma anche un tremolio forte e un fiore agitato dal vento, ma entra un quarto della luce di 250, quindi serve il sole.</td></tr>
+                <tr><td>Gli altri numeri</td><td>Stessa regola, per esempio <code>60</code> è 1/60.</td></tr>
                 <tr><td><code>T</code></td><td>Il tempo si sceglie con una ghiera di comando, anche valori che sulla ghiera non ci sono (pag. 75).</td></tr>
                 <tr><td><code>B</code></td><td>Posa: la fotocamera scatta finché tieni premuto il pulsante, fino a 60 minuti. Serve il treppiede (pag. 80).</td></tr>
             </tbody>
         </table>
+        <p>Più il tempo è breve, più movimento ferma e meno luce entra. Con l'ISO su <code>AUTO1</code> la fotocamera
+        compensa alzando l'ISO fino a 1600, e oltre la foto viene più scura. Usa il tempo più breve che la luce permette
+        senza che l'ISO arrivi a 1600.</p>
+        <p>Nella foto ingrandita il mosso dice da dove viene. Se tutta l'immagine è strisciata nella stessa direzione,
+        anche le foglie ferme vicino al soggetto, si sono mosse le mani. Se è strisciato solo il soggetto e ciò che ha
+        intorno è nitido, si è mosso lui. Nel macro il tremolio pesa più che in una foto normale, perché l'inquadratura è
+        larga pochi centimetri e un millimetro di spostamento ne è una parte visibile.</p>
 
         <h3 id="modi">Da cosa dipende la lettera P, S, A o M</h3>
         <p>La X-T30 III non ha una ghiera dei modi. Con la levetta AUTO fuori da <code>AUTO</code>, la lettera sul display
@@ -140,20 +148,29 @@
 
         <h2 id="iso">ISO: AUTO1, AUTO2, AUTO3</h2>
         <p>L'ISO non ha una ghiera. Si sceglie dal menu o con la ghiera anteriore sulla voce ISO. Con un programma AUTO la
-        fotocamera alza l'ISO quanto serve per non usare un tempo più lungo di quello indicato nella tabella. Arrivata
-        all'ISO massimo, allunga il tempo (pag. 97).</p>
+        fotocamera sceglie l'ISO da sola, tra 160 e il massimo della tabella (pag. 97).</p>
         <table>
-            <thead><tr><th>Programma</th><th>ISO massimo</th><th>Tempo più lungo prima dell'ISO massimo</th></tr></thead>
+            <thead><tr><th>Programma</th><th>ISO massimo</th><th>Tempo di scatto più lungo prima di alzare l'ISO</th><th>Quando usarlo</th></tr></thead>
             <tbody>
-                <tr><td><code>AUTO1</code></td><td>1600</td><td>1/250</td></tr>
-                <tr><td><code>AUTO2</code></td><td>6400</td><td>1/125</td></tr>
-                <tr><td><code>AUTO3</code></td><td>12800</td><td>1/60</td></tr>
+                <tr><td><code>AUTO1</code></td><td>1600</td><td>1/250</td><td>All'aperto, e sempre con il macro in mano.</td></tr>
+                <tr><td><code>AUTO2</code></td><td>6400</td><td>1/125</td><td>Al chiuso con lo zoom, in una stanza illuminata.</td></tr>
+                <tr><td><code>AUTO3</code></td><td>12800</td><td>1/60</td><td>Al chiuso con lo zoom e poca luce. Con il macro solo con la ghiera dei tempi su <code>250</code>, se no il tempo arriva a 1/60 e la foto viene mossa.</td></tr>
             </tbody>
         </table>
-        <p><code>AUTO1</code> è quello di tutti i giorni, anche per il macro in mano. <code>AUTO2</code> e
-        <code>AUTO3</code> servono al chiuso con lo zoom, che ha lo stabilizzatore. Con il macro in mano e poca luce,
-        <code>AUTO3</code> va usato con la ghiera dei tempi su <code>250</code>, se no il tempo scende a 1/60 e la foto
-        viene mossa.</p>
+        <p>Con la ghiera dei tempi su <code>A</code>, mentre la luce cala, la fotocamera procede in tre passi. Con
+        <code>AUTO1</code>:</p>
+        <ol>
+            <li>finché basta, l'ISO resta a 160 e il tempo si allunga fino a 1/250;</li>
+            <li>arrivata a 1/250, tiene fermo il tempo e alza l'ISO;</li>
+            <li>arrivata a 1600, non può più alzare l'ISO e torna ad allungare il tempo. Da vicino, in mano, cominciano le
+                foto mosse.</li>
+        </ol>
+        <p>Con la ghiera dei tempi su un numero il tempo resta quello e la fotocamera regola solo l'ISO, senza superare il
+        massimo. Oltre, la foto viene più scura.</p>
+        <p><code>AUTO1</code> tiene il tempo breve, come serve al macro in mano, e per farlo alza presto l'ISO.
+        <code>AUTO2</code> e <code>AUTO3</code> lasciano allungare il tempo fino a 1/125 o 1/60, che con lo zoom va bene
+        perché lo stabilizzatore compensa le mani, e così l'ISO resta più basso. Al buio salgono fino a 6400 o 12800
+        prima di allungare il tempo oltre quel limite, con più grana ma senza foto mosse se il soggetto sta fermo.</p>
         <h3 id="auto2">Scegliere AUTO2 e controllarlo</h3>
         <ol class="passi">
             <li><p>Premi <span class="comando" role="button" tabindex="0" data-c="menu-ok"><code>MENU/OK</code></span>, vai nella
